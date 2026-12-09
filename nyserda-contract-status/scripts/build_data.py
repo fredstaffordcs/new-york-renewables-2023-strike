@@ -1,6 +1,6 @@
 """Build the per-row dataset for the chart from the NYSERDA Large-Scale Renewable
 Projects file (data through 09/30/2026, which now carries the RESRFP25-1 contracts)
-plus the rebid links in NY_RES_rebid_crosswalk.xlsx (10/23/2026 version)."""
+plus the rebid links in NY_RES_rebid_crosswalk.xlsx (12/9/2026 version)."""
 import re, sys, pandas as pd, openpyxl
 pd.set_option("display.width", 220); pd.set_option("display.max_rows", 400)
 
@@ -94,10 +94,10 @@ rows["linked"] = rows.replaced_later | rows.is_rebid
 assert (rows.loc[list(earlier), "status"] == "Cancelled").all()
 
 # ---- Under construction. NYSERDA's status field has no construction stage, so
-# this comes from NYISO's queue (status 12 "Under Construction", 9/30/2026 file,
-# per the crosswalk's roster column AK)
-# or EIA-860M (status U/V, August 2026) -- either source is enough. No newer
-# NYISO or EIA file has been added since; Baron Winds II, the one project that
+# this comes from NYISO's queue (status 12 "Under Construction", 10/31/2026 file,
+# per the crosswalk's roster column AM)
+# or EIA-860M (status U/V/TS, October 2026) -- either source is enough. Re-checked
+# 12/9/2026 against both: the set below is unchanged. Baron Winds II, the one project that
 # had crossed into operation ahead of NYSERDA, is now Operational in NYSERDA's
 # own 9/30 data, so no "built ahead of NYSERDA" override is needed any more.
 # Excelsior (q721) moved to NYISO's "In Service" sheet in the 9/30 queue. NYISO "In

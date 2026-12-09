@@ -81,7 +81,8 @@ python3 -I scripts/crosswalk_update_toolkit.py refs workbooks/NY_RES_rebid_cross
 ## 3. Other sources
 
 - **NYPA dashboard.** Read the feature layer (cache-busting the request, and reconciling the feature count)
-  and compare field by field against the stored read. Also check public reporting for each coded project.
+  and compare field by field against the stored read. List NYPA's ArcGIS services too: on 12/8/2026 NYPA moved the
+  dashboard to a new layer (`SiteLocationsDashboardProduction_MCS`) and left the old one frozen at 9/30/2026. Also check public reporting for each coded project.
   Record findings with a dated prefix. Never raise a match tier without a statement naming the project.
 - **EIA 860M.** Filter `Plant State == 'NY'`, key on plant and generator ID, diff against the previous month,
   and note changes bearing on the 117. It corroborates and never overrides other sources.
@@ -110,7 +111,11 @@ These are unresolved and should be resolved explicitly rather than silently:
 - **Roster #97** (Hecate Energy Greene County 1 and queue 569) is still provisional.
 - **Watchlist:** Excelsior (#3) is In Service in NYISO but still Under Development in NYSERDA; High Bridge (#27)
   has a withdrawn queue position but a live contract; South Ripley (#25) and Orleans / Hemlock Ridge (#90) have
-  cancelled contracts but active queue positions; Cider Solar (#2) keeps slipping its in-service date.
+  cancelled contracts but active queue positions; Cider Solar (#2) keeps slipping its in-service date; Mohawk (#40)
+  withdrew from the queue on 10/31/2026 while NYPA's draft keeps it (M1) at a reduced 64 MW, completion Q4 2031 -
+  likely re-entering the queue at the smaller size. Watch for a ~64 MW request at St. Johnsville - Marshville 115 kV.
+  The M1 match tier stays Strong inferred; match confidence (which project) and project status (at risk) are tracked
+  separately.
 - **Pending price adjustments** on Flat Stone, Grassy Knoll, Hills and Watkins Road.
 - **Unpublished strikes:** RESRFP24-1, and RESRFP25-1 wind and solar.
 - **NYPA matches** remain unconfirmed for all Plan-flagged and Strong inferred rows.

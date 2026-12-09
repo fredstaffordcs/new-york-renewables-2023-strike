@@ -6,9 +6,9 @@ The analysis combines four public sources. Source data is not redistributed in t
 | Source | What it supplies | Vintages used |
 |---|---|---|
 | **NYSERDA**, [Large-scale Renewable Projects Reported by NYSERDA: Beginning 2004](https://data.ny.gov/Energy-Environment/Large-scale-Renewable-Projects-Reported-by-NYSERDA/dprp-55ye) (Open NY dataset `dprp-55ye`) | Contract status, MW, strike prices, solicitation, queue number | 1/30/2024, 3/31/2026, 6/11/2026, 9/30/2026 |
-| **NYISO**, [Interconnection Queue](https://www.nyiso.com/interconnections) (monthly Excel file) | Queue status of each project, matched by queue position | 4/30/2026 through 9/30/2026 |
-| **NYPA**, Renewables Dashboard (public ArcGIS feature layer) | Project codes, MW, town, developer, schedule | Layer edited 9/30/2026 (41 features) |
-| **EIA**, [Form 860M](https://www.eia.gov/electricity/data/eia860m/) | Construction/operating status, corroboration only | September 2026 |
+| **NYISO**, [Interconnection Queue](https://www.nyiso.com/interconnections) (monthly Excel file) | Queue status of each project, matched by queue position | 4/30/2026 through 10/31/2026 |
+| **NYPA**, Renewables Dashboard (public ArcGIS feature layer) | Project codes, MW, town, developer, schedule | Re-published 12/8/2026 on a new layer (72 features), mirroring the Dec-2026 public comment draft plan; earlier layer edited 9/30/2026 (41 features) |
+| **EIA**, [Form 860M](https://www.eia.gov/electricity/data/eia860m/) | Construction/operating status, corroboration only | October 2026 |
 
 Other inputs: the Public Service Commission petition and order in Case 15-E-0302 (June 2023 petition,
 denied 10/12/2023); NYSERDA solicitation award fact sheets; Article 10 / ORES permit records; and public
@@ -30,8 +30,10 @@ news reporting, cited in the workbook where used.
 |---|---|
 | Oct 2026 | NYSERDA through 9/30/2026 (first RESRFP25-1 contracts); NYISO 8/31 then 9/30/2026; NYPA dashboard columns added |
 | 12 Nov 2026 | Notes refreshed (EIA September 860M corroboration, re-check dates). No counts changed. |
+| 9 Dec 2026 | NYISO 10/31/2026 (Mohawk withdrew; 40 / 8 / 38); EIA October 860M notes; NYPA dashboard re-published 12/8/2026 with the Dec-2026 draft plan (16 of the 86 on it; B1, N2, O1 and R3 dropped by NYPA); chart's NYPA layer updated. |
 
-Latest upstream status when this was published (12 Nov 2026): the NYSERDA dataset was last refreshed
-9/30/2026, NYISO's newest posted file was 9/30/2026, the NYPA layer was last edited 9/30/2026, and EIA's
-September file was the latest. Next expected: NYISO 10/31 file, EIA October file (late November), a NYPA
-quarter-end refresh (about late December) and the next NYSERDA quarterly refresh (about early January 2027).
+Latest upstream status when this was published (9 Dec 2026): the NYSERDA dataset was last refreshed
+9/30/2026, NYISO's newest file was dated 10/31/2026, NYPA re-published its dashboard on 12/8/2026 with a public
+comment draft of its renewables plan (comments through 3/12/2027), and EIA's October 860M was the latest. Next
+expected: NYISO's 11/30 file, EIA's November file (late December), the next NYSERDA quarterly refresh (about early
+January 2027) and NYPA's final plan after the comment period.

@@ -4,7 +4,7 @@ Static PNG chart: how little of NYSERDA's large-scale renewable contract capacit
 
 Data: build_data.py -> rows.pkl (NYSERDA dataset through 09/30/2026, incl. the
 RESRFP25-1 contracts, + rebid links from NY_RES_rebid_crosswalk.xlsx);
-build_nypa.py -> NYPA flags (NYPA_dashboard_roster_vs_NYSERDA.xlsx).
+build_nypa.py -> NYPA flags (NYPA_dashboard_roster_vs_NYSERDA.xlsx, dashboard re-published 12/8/2026).
 Offshore MW are added into the same bars without visual distinction.
 """
 import pandas as pd
@@ -215,14 +215,14 @@ fig.text(0.085, 0.107,
          fontsize=9, color=TEXT_MUTED, ha="left")
 foot = [
     "Sources: NYSERDA Large-Scale Renewable Projects (data through 9/30/2026, incl. RESRFP25-1 contracts); "
-    "NYISO interconnection queue (9/30/2026); EIA-860M (August 2026).",
+    "NYISO interconnection queue (10/31/2026); EIA-860M (October 2026).",
     "All NYSERDA Tier 1 land-based awards (incl. repowers, upgrades, hydro, biogas, fuel cells) and offshore wind (OREC) awards, "
     "by solicitation name year. *Pre-2017: solicitations 2554/2985/3084/3257.",
     "Under construction: NYISO queue status 12 or EIA-860M status U/V; NYSERDA lists these as under development. Excelsior (280 MW) "
     "is energized (NYISO: in service) but not yet commercially operating.",
     "Hatched: a cancelled award whose site was later rebid, or the rebid itself (matched by queue, permitting case or "
     "NYSERDA bid rosters); add-ons to active awards aren't hatched.",
-    "\u2021NYPA Renewables Dashboard (edited 9/30/2026), utility-scale wind & solar; excludes storage and distributed solar. Most entries are "
+    "\u2021NYPA dashboard & draft plan (12/8/2026), utility-scale wind & solar; excludes storage and distributed solar. Most entries are "
     "non-binding letters of intent; most NYSERDA matches inferred.",
 ]
 for k, line in enumerate(foot):
