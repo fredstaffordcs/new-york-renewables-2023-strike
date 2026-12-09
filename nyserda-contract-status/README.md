@@ -30,6 +30,12 @@ MW NYPA listed in each plan document, split into projects carried over and newly
 
 The January 2025 plan (37 projects) isn't shown separately: its three drops (D1, D2, E1) fall in the October 2024 to July 2025 step.
 
+## Social chart: NYPA's current projects
+
+![NYPA current projects](output/nypa_current_projects_social.png)
+
+A 4:5 image (1600 x 2000 px) of the 72 entries on NYPA's dashboard (12/8/2026) by technology and developer role, sized by MW at NYPA's estimated completion date, with MW due each year and how far completion dates moved since the December 2025 plan. Built by `scripts/make_nypa_social.py` from `data/nypa_current_projects.csv` and `data/nypa_portfolio_sites.csv`.
+
 ## Inputs (`data/`)
 
 - `nyserda_20260930.csv`: NYSERDA, *Large-scale Renewable Projects Reported by NYSERDA: Beginning 2004* (Open NY dataset dprp-55ye), data through 9/30/2026.
@@ -54,6 +60,7 @@ python scripts/build_nypa.py
 python scripts/make_chart.py
 python scripts/export_table.py
 python scripts/make_nypa_chart.py
+python scripts/make_nypa_social.py
 ```
 
 Outputs are written to `output/`: the chart PNG, `ny_renewable_status_by_round.csv`, and the companion NYPA chart (`nypa_pipeline_chart.png`, with `nypa_pipeline_flows.csv`). Intermediate `.pkl` files also land there and need not be committed.
