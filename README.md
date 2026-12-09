@@ -31,17 +31,19 @@ Of the 86 petition projects:
   Strikes for RESRFP24-1 and RESRFP25-1 wind and solar awards are not yet public, so they are excluded.
 - **Winning did not mean building.** Of the 38 RESRFP23-1 and 24-1 winners in the group, as of the
   9/30/2026 NYSERDA data, 31 are under development, 6 are cancelled and 1 is operational.
-- **Interconnection queue (NYISO, 9/30/2026):** 41 of the 86 are still active (4,202.68 MW), 8 are in service
-  (769.48 MW) and 37 have withdrawn (2,563.83 MW).
-- **NYPA overlap:** 14 of the 86 appear to be on the New York Power Authority's renewables dashboard
-  (1,940 MW). Several of these matches are inferred rather than confirmed; see [Caveats](#caveats).
+- **Interconnection queue (NYISO, 10/31/2026):** 40 of the 86 are still active (4,112.18 MW), 8 are in service
+  (769.48 MW) and 38 have withdrawn (2,654.33 MW).
+- **NYPA overlap:** 16 of the 86 appear on the New York Power Authority's renewables dashboard as re-published
+  with its December 2026 draft plan (2,190 MW). Several of these matches are inferred rather than confirmed; see
+  [Caveats](#caveats).
 
 ![Strike price increases for re-bid projects](figures/ny_rebid_price_increases.png)
 
 ## NYSERDA contract status by round
 
 How much of the large-scale renewable capacity NYSERDA has contracted is operating, under construction,
-in development or cancelled, with NYPA's involvement alongside (status as of 9/30/2026). Of 20,688 MW
+in development or cancelled, with NYPA's involvement alongside (NYSERDA status as of 9/30/2026; NYPA as of its
+12/8/2026 draft plan). Of 20,688 MW
 contracted, counting each site once, 7% is operating, 14% under construction, 21% in development and 58%
 cancelled. Method, inputs and scripts are in [`nyserda-contract-status/`](nyserda-contract-status).
 
