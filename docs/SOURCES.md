@@ -8,6 +8,7 @@ The analysis combines four public sources. Source data is not redistributed in t
 | **NYSERDA**, [Large-scale Renewable Projects Reported by NYSERDA: Beginning 2004](https://data.ny.gov/Energy-Environment/Large-scale-Renewable-Projects-Reported-by-NYSERDA/dprp-55ye) (Open NY dataset `dprp-55ye`) | Contract status, MW, strike prices, solicitation, queue number | 1/30/2024, 3/31/2026, 6/11/2026, 9/30/2026 |
 | **NYISO**, [Interconnection Queue](https://www.nyiso.com/interconnections) (monthly Excel file) | Queue status of each project, matched by queue position | 4/30/2026 through 10/31/2026 |
 | **NYPA**, Renewables Dashboard (public ArcGIS feature layer) | Project codes, MW, town, developer, schedule | Re-published 12/8/2026 on a new layer (72 features), mirroring the Dec-2026 public comment draft plan; earlier layer edited 9/30/2026 (41 features) |
+| **NYPA**, Renewables Strategic Plans: [Oct-2024 draft](https://www.nypa.gov/-/media/nypa/documents/document-library/renewables/NYPA-Renewables-Draft-Strategic-Plan), Jan-2025 plan, [Jul-2025 draft](https://www.nypa.gov/-/media/nypa/documents/document-library/renewables/Draft%20NYPA%20Renewables%20Updated%20Strategic%20Plan%20%207292025), [Dec-2025 plan](https://edge.sitecorecloud.io/newyorkpowe1810-nypa32f6-prodnewd354-e629/media/Feature/nypa-sites/Renewables-Media/2025-Updated-Strategic-Plan---12092025.pdf), [Dec-2026 draft](https://edge.sitecorecloud.io/newyorkpowe1810-nypa32f6-prodnewd354-e629/media/Feature/nypa-sites/Public-Hearings/2026-2027/NYPA-Renewables-Strategic-Plan-Public-Comment-Draft-12082026.pdf) | Projects and storage sites NYPA listed and later dropped ('Dropped by NYPA' tab of `nypa_roster.xlsx`) | Oct 2024 through 12/8/2026 |
 | **EIA**, [Form 860M](https://www.eia.gov/electricity/data/eia860m/) | Construction/operating status, corroboration only | October 2026 |
 
 Other inputs: the Public Service Commission petition and order in Case 15-E-0302 (June 2023 petition,
@@ -31,6 +32,7 @@ news reporting, cited in the workbook where used.
 | Oct 2026 | NYSERDA through 9/30/2026 (first RESRFP25-1 contracts); NYISO 8/31 then 9/30/2026; NYPA dashboard columns added |
 | 12 Nov 2026 | Notes refreshed (EIA September 860M corroboration, re-check dates). No counts changed. |
 | 9 Dec 2026 | NYISO 10/31/2026 (Mohawk withdrew; 40 / 8 / 38); EIA October 860M notes; NYPA dashboard re-published 12/8/2026 with the Dec-2026 draft plan (16 of the 86 on it; B1, N2, O1 and R3 dropped by NYPA); chart's NYPA layer updated. |
+| 9 Dec 2026 (later) | NYPA review workbook: 'Dropped by NYPA' tab lists every project and storage site NYPA has dropped across its plans (30 projects, 3,112 MW; 73 portfolio sites, 353 MW); storage-portfolio labels corrected (S2.5-51; 19 / 50 / 32 sites). Chart numbers unchanged. |
 
 Latest upstream status when this was published (9 Dec 2026): the NYSERDA dataset was last refreshed
 9/30/2026, NYISO's newest file was dated 10/31/2026, NYPA re-published its dashboard on 12/8/2026 with a public
