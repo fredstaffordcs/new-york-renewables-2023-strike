@@ -32,7 +32,7 @@ news reporting, cited in the workbook where used.
 | Oct 2026 | NYSERDA through 9/30/2026 (first RESRFP25-1 contracts); NYISO 8/31 then 9/30/2026; NYPA dashboard columns added |
 | 12 Nov 2026 | Notes refreshed (EIA September 860M corroboration, re-check dates). No counts changed. |
 | 9 Dec 2026 | NYISO 10/31/2026 (Mohawk withdrew; 40 / 8 / 38); EIA October 860M notes; NYPA dashboard re-published 12/8/2026 with the Dec-2026 draft plan (16 of the 86 on it; B1, N2, O1 and R3 dropped by NYPA); chart's NYPA layer updated. |
-| 9 Dec 2026 (later) | NYPA review workbook: 'Dropped by NYPA' tab lists every project and storage site NYPA has dropped across its plans (30 projects, 3,112 MW; 73 portfolio sites, 353 MW); storage-portfolio labels corrected (S2.5-51; 19 / 50 / 32 sites). Chart numbers unchanged. |
+| 9 Dec 2026 (later) | NYPA review workbook: 'Dropped by NYPA' tab lists every project and storage site NYPA has dropped across its plans (30 projects, 3,112 MW; 73 portfolio sites, 353 MW); storage-portfolio labels corrected (S2.5-51; 19 / 50 / 32 sites). Main chart gains a dotted 'dropped by NYPA' segment (2,376 MW wind & solar); new companion chart of NYPA's pipeline by plan document (`nyserda-contract-status/output/nypa_pipeline_chart.png`). NYSERDA headline numbers unchanged. |
 
 Latest upstream status when this was published (9 Dec 2026): the NYSERDA dataset was last refreshed
 9/30/2026, NYISO's newest file was dated 10/31/2026, NYPA re-published its dashboard on 12/8/2026 with a public

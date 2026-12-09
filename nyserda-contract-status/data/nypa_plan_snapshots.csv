@@ -1,0 +1,615 @@
+plan,code,level,type,category,mw
+oct24,A1,project,BESS,Storage,130
+oct24,B1,project,Solar,Wind/solar,140
+oct24,B2,project,Solar,Wind/solar,20
+oct24,B3,project,Solar,Wind/solar,20
+oct24,B4,project,Solar,Wind/solar,250
+oct24,B5,project,Solar,Wind/solar,200
+oct24,C1,project,Solar,Wind/solar,250
+oct24,C2,project,Solar,Wind/solar,270
+oct24,D1,project,Solar,Wind/solar,20
+oct24,D2,project,Solar,Wind/solar,20
+oct24,D3,project,Solar,Wind/solar,20
+oct24,E1,project,Solar,Wind/solar,339
+oct24,E2,project,Solar,Wind/solar,100
+oct24,E3,project,Solar,Wind/solar,184
+oct24,E4,project,Solar,Wind/solar,185
+oct24,E5,project,Solar,Wind/solar,75
+oct24,E6,project,Solar,Wind/solar,199
+oct24,E7,project,Solar,Wind/solar,199
+oct24,F1,project,Solar,Wind/solar,50
+oct24,F2,project,Solar,Wind/solar,180
+oct24,F3,project,Solar,Wind/solar,200
+oct24,F4,project,Solar,Wind/solar,79.8
+oct24,G1,project,Solar,Wind/solar,30
+oct24,G2,project,Solar,Wind/solar,42
+oct24,G3,project,Solar,Wind/solar,100
+oct24,G4,project,Solar,Wind/solar,20
+oct24,G5,project,Solar (DER),Distributed solar,1.52
+oct24,G6,project,Solar (DER),Distributed solar,1.0
+oct24,G11,project,Solar (DER),Distributed solar,1.38
+oct24,G14,project,Solar (DER),Distributed solar,1.5
+oct24,G15,project,Solar (DER),Distributed solar,4.96
+oct24,G16,project,Solar (DER),Distributed solar,1.54
+oct24,H1,project,BESS,Storage,10
+oct24,H2,project,BESS,Storage,50
+oct24,H3,project,BESS,Storage,50
+oct24,H4,project,BESS,Storage,50
+oct24,J1,project,Solar (DER),Distributed solar,5
+oct24,K1,project,Solar (DER),Distributed solar,10
+oct24,K3,project,BESS,Storage,140
+oct24,K4,project,BESS,Storage,4
+jul25,A1,project,BESS,Storage,130
+jul25,B1,project,Solar,Wind/solar,140
+jul25,B2,project,Solar,Wind/solar,20
+jul25,B3,project,Solar,Wind/solar,20
+jul25,B4,project,Solar,Wind/solar,250
+jul25,B5,project,Solar,Wind/solar,200
+jul25,B6,project,Solar,Wind/solar,100
+jul25,C1,project,Solar,Wind/solar,250
+jul25,C2,project,Solar,Wind/solar,270
+jul25,D3,project,Solar,Wind/solar,20
+jul25,E2,project,Solar,Wind/solar,100
+jul25,E3,project,Solar,Wind/solar,180
+jul25,E4,project,Solar,Wind/solar,185
+jul25,E5,project,Solar,Wind/solar,75
+jul25,E6,project,Solar,Wind/solar,199
+jul25,E7,project,Solar,Wind/solar,115
+jul25,E8,project,Wind,Wind/solar,449
+jul25,E9,project,Wind,Wind/solar,247.5
+jul25,F1,project,Solar,Wind/solar,50
+jul25,F2,project,Solar,Wind/solar,180
+jul25,F3,project,Solar,Wind/solar,200
+jul25,F4,project,Solar,Wind/solar,79.8
+jul25,G1,project,Solar,Wind/solar,30
+jul25,G2,project,Solar,Wind/solar,42
+jul25,G3,project,Solar,Wind/solar,100
+jul25,G4,project,Solar,Wind/solar,20
+jul25,G5,project,Solar (DER),Distributed solar,1.52
+jul25,G6,project,Solar (DER),Distributed solar,1.0
+jul25,G11,project,Solar (DER),Distributed solar,1.38
+jul25,G14,project,Solar (DER),Distributed solar,1.5
+jul25,G15,project,Solar (DER),Distributed solar,4.96
+jul25,G16,project,Solar (DER),Distributed solar,1.54
+jul25,G17,project,Solar (DER),Distributed solar,0.4
+jul25,G18,project,Solar,Wind/solar,22
+jul25,G19,project,Solar (DER),Distributed solar,5
+jul25,H1,project,BESS,Storage,10
+jul25,H2,project,BESS,Storage,50
+jul25,H3,project,BESS,Storage,50
+jul25,H4,project,BESS,Storage,50
+jul25,I1,project,Solar (DER),Distributed solar,1.4
+jul25,J1,project,Solar (DER),Distributed solar,5
+jul25,K1,project,Solar (DER),Distributed solar,10
+jul25,K3,project,BESS,Storage,140
+jul25,K4,project,BESS,Storage,4
+jul25,L1,project,Solar,Wind/solar,100
+jul25,L2,project,Solar,Wind/solar,125
+jul25,M1,project,Solar,Wind/solar,90.5
+jul25,M2,project,Wind,Wind/solar,100
+jul25,N1,project,Solar,Wind/solar,240
+jul25,N2,project,Solar,Wind/solar,350
+jul25,N3,project,Solar,Wind/solar,200
+jul25,O1,project,Solar,Wind/solar,42
+jul25,O2,project,Solar,Wind/solar,20
+jul25,P1,project,CAES,Storage,500
+jul25,Q1,project,Solar,Wind/solar,20
+jul25,Q2,project,Solar,Wind/solar,10
+jul25,R1,project,BESS,Storage,120
+jul25,R2,project,Solar,Wind/solar,60
+jul25,R3,project,Solar,Wind/solar,100
+jul25,R4,project,BESS,Storage,50
+jul25,R5,project,BESS,Storage,130
+jul25,R6.1,site,BESS site,Storage,5.0
+jul25,R6.2,site,BESS site,Storage,3.0
+jul25,R6.3,site,BESS site,Storage,5.0
+jul25,R6.4,site,BESS site,Storage,5.0
+jul25,R6.5,site,BESS site,Storage,5.0
+jul25,R6.6,site,BESS site,Storage,5.0
+jul25,R6.7,site,BESS site,Storage,5.0
+jul25,R6.8,site,BESS site,Storage,5.0
+jul25,R6.9,site,BESS site,Storage,5.0
+jul25,R6.10,site,BESS site,Storage,5.0
+jul25,R6.11,site,BESS site,Storage,5.0
+jul25,R6.12,site,BESS site,Storage,5.0
+jul25,S1.1,site,BESS site,Storage,3.78
+jul25,S1.2,site,BESS site,Storage,3.6
+jul25,S1.3,site,BESS site,Storage,2.88
+jul25,S1.4,site,BESS site,Storage,4.8
+jul25,S1.5,site,BESS site,Storage,2.88
+jul25,S1.6,site,BESS site,Storage,4.8
+jul25,S1.7,site,BESS site,Storage,4.8
+jul25,S1.8,site,BESS site,Storage,4.8
+jul25,S1.9,site,BESS site,Storage,4.8
+jul25,S1.10,site,BESS site,Storage,4.8
+jul25,S1.11,site,BESS site,Storage,4.8
+jul25,S1.12,site,BESS site,Storage,4.8
+jul25,S1.13,site,BESS site,Storage,4.8
+jul25,S1.14,site,BESS site,Storage,4.8
+jul25,S1.15,site,BESS site,Storage,4.8
+jul25,S1.16,site,BESS site,Storage,4.8
+jul25,S1.17,site,BESS site,Storage,4.8
+jul25,S1.18,site,BESS site,Storage,4.8
+jul25,S1.19,site,BESS site,Storage,4.8
+jul25,S1.20,site,BESS site,Storage,4.8
+jul25,S1.21,site,BESS site,Storage,4.8
+jul25,S1.22,site,BESS site,Storage,4.8
+jul25,S1.23,site,BESS site,Storage,4.8
+jul25,S1.24,site,BESS site,Storage,4.8
+jul25,S1.25,site,BESS site,Storage,4.8
+jul25,S1.26,site,BESS site,Storage,4.8
+jul25,S1.27,site,BESS site,Storage,4.8
+jul25,S1.28,site,BESS site,Storage,4.8
+jul25,S1.29,site,BESS site,Storage,4.8
+jul25,S1.30,site,BESS site,Storage,4.8
+jul25,S1.31,site,BESS site,Storage,4.8
+jul25,S1.32,site,BESS site,Storage,4.8
+jul25,S1.33,site,BESS site,Storage,4.8
+jul25,S1.34,site,BESS site,Storage,4.8
+jul25,S1.35,site,BESS site,Storage,4.8
+jul25,S1.36,site,BESS site,Storage,4.8
+jul25,S1.37,site,BESS site,Storage,4.8
+jul25,S1.38,site,BESS site,Storage,4.8
+jul25,S1.39,site,BESS site,Storage,4.8
+jul25,S1.40,site,BESS site,Storage,4.8
+jul25,S1.41,site,BESS site,Storage,4.8
+jul25,S1.42,site,BESS site,Storage,4.8
+jul25,S1.43,site,BESS site,Storage,4.8
+jul25,S1.44,site,BESS site,Storage,4.8
+jul25,S1.45,site,BESS site,Storage,4.8
+jul25,S1.46,site,BESS site,Storage,4.8
+jul25,S1.47,site,BESS site,Storage,4.8
+jul25,S1.48,site,BESS site,Storage,4.8
+jul25,S1.49,site,BESS site,Storage,4.8
+jul25,S1.50,site,BESS site,Storage,4.8
+jul25,S1.51,site,BESS site,Storage,4.8
+jul25,S1.52,site,BESS site,Storage,4.8
+jul25,S1.53,site,BESS site,Storage,4.8
+jul25,S1.54,site,BESS site,Storage,4.8
+jul25,S1.55,site,BESS site,Storage,4.8
+jul25,S1.56,site,BESS site,Storage,4.8
+jul25,S1.57,site,BESS site,Storage,4.8
+jul25,S1.58,site,BESS site,Storage,4.8
+jul25,S1.59,site,BESS site,Storage,4.8
+jul25,S1.60,site,BESS site,Storage,4.8
+jul25,S1.61,site,BESS site,Storage,4.8
+jul25,S1.62,site,BESS site,Storage,4.8
+jul25,S1.63,site,BESS site,Storage,4.8
+jul25,S1.64,site,BESS site,Storage,4.8
+jul25,S1.65,site,BESS site,Storage,4.8
+jul25,S1.66,site,BESS site,Storage,4.8
+jul25,S1.67,site,BESS site,Storage,4.8
+jul25,S1.68,site,BESS site,Storage,4.8
+jul25,S1.69,site,BESS site,Storage,4.8
+jul25,S1.70,site,BESS site,Storage,4.8
+jul25,S1.71,site,BESS site,Storage,4.8
+jul25,S1.72,site,BESS site,Storage,4.8
+jul25,S1.73,site,BESS site,Storage,4.8
+jul25,S1.74,site,BESS site,Storage,4.8
+jul25,S1.75,site,BESS site,Storage,4.8
+jul25,S2.1,site,BESS site,Storage,4.896
+jul25,S2.2,site,BESS site,Storage,4.896
+jul25,S2.3,site,BESS site,Storage,4.896
+jul25,S2.4,site,BESS site,Storage,4.896
+jul25,S2.5,site,BESS site,Storage,4.896
+jul25,S2.6,site,BESS site,Storage,4.896
+jul25,S2.7,site,BESS site,Storage,4.896
+jul25,S2.8,site,BESS site,Storage,4.896
+jul25,S2.9,site,BESS site,Storage,4.896
+jul25,S2.10,site,BESS site,Storage,4.896
+jul25,S2.11,site,BESS site,Storage,4.896
+jul25,S2.12,site,BESS site,Storage,4.896
+jul25,S2.13,site,BESS site,Storage,4.896
+jul25,S2.14,site,BESS site,Storage,4.896
+jul25,S2.15,site,BESS site,Storage,4.896
+jul25,S2.16,site,BESS site,Storage,4.896
+jul25,S2.17,site,BESS site,Storage,4.896
+jul25,S2.18,site,BESS site,Storage,4.896
+jul25,S2.19,site,BESS site,Storage,4.896
+jul25,S2.20,site,BESS site,Storage,4.896
+jul25,S2.21,site,BESS site,Storage,4.896
+jul25,S2.22,site,BESS site,Storage,4.896
+jul25,S2.23,site,BESS site,Storage,4.896
+jul25,S2.24,site,BESS site,Storage,4.896
+jul25,S2.25,site,BESS site,Storage,4.896
+jul25,S2.26,site,BESS site,Storage,4.896
+jul25,S2.27,site,BESS site,Storage,4.896
+jul25,S2.28,site,BESS site,Storage,4.896
+jul25,S2.29,site,BESS site,Storage,4.896
+jul25,S2.30,site,BESS site,Storage,4.896
+jul25,S2.31,site,BESS site,Storage,4.896
+jul25,S2.32,site,BESS site,Storage,4.896
+jul25,S2.33,site,BESS site,Storage,4.896
+jul25,S2.34,site,BESS site,Storage,4.896
+jul25,S2.35,site,BESS site,Storage,4.896
+jul25,S2.36,site,BESS site,Storage,4.896
+jul25,S2.37,site,BESS site,Storage,4.896
+jul25,S2.38,site,BESS site,Storage,4.896
+jul25,S2.39,site,BESS site,Storage,4.896
+jul25,S2.40,site,BESS site,Storage,4.896
+jul25,S2.41,site,BESS site,Storage,4.896
+jul25,S2.42,site,BESS site,Storage,4.896
+jul25,S2.43,site,BESS site,Storage,4.896
+jul25,S2.44,site,BESS site,Storage,4.896
+jul25,S2.45,site,BESS site,Storage,4.896
+jul25,S2.46,site,BESS site,Storage,4.896
+jul25,S2.47,site,BESS site,Storage,4.896
+jul25,S2.48,site,BESS site,Storage,4.896
+jul25,S2.49,site,BESS site,Storage,4.896
+jul25,S2.50,site,BESS site,Storage,4.896
+jul25,S2.51,site,BESS site,Storage,4.896
+jul25,S2.52,site,BESS site,Storage,4.896
+jul25,S2.53,site,BESS site,Storage,4.896
+jul25,S2.54,site,BESS site,Storage,4.896
+jul25,S2.55,site,BESS site,Storage,4.896
+jul25,S2.56,site,BESS site,Storage,4.896
+jul25,S2.57,site,BESS site,Storage,4.896
+jul25,S2.58,site,BESS site,Storage,4.896
+jul25,S2.59,site,BESS site,Storage,4.896
+jul25,S2.60,site,BESS site,Storage,4.896
+jul25,S2.61,site,BESS site,Storage,4.896
+jul25,S2.62,site,BESS site,Storage,4.896
+jul25,S2.63,site,BESS site,Storage,4.896
+jul25,S2.64,site,BESS site,Storage,4.896
+jul25,S2.65,site,BESS site,Storage,4.896
+dec25,B1,project,Solar,Wind/solar,140.0
+dec25,B4,project,Solar,Wind/solar,250.0
+dec25,B5,project,Solar,Wind/solar,200.0
+dec25,B6,project,Solar,Wind/solar,100.0
+dec25,C1,project,Solar,Wind/solar,250.0
+dec25,C2,project,Solar,Wind/solar,270.0
+dec25,D3,project,Solar,Wind/solar,20.0
+dec25,E3,project,Solar,Wind/solar,180.0
+dec25,E8,project,Wind,Wind/solar,449.0
+dec25,E9,project,Wind,Wind/solar,252.0
+dec25,F1,project,Solar,Wind/solar,50.0
+dec25,F2,project,Solar,Wind/solar,180.0
+dec25,F3,project,Solar,Wind/solar,200.0
+dec25,F4,project,Solar,Wind/solar,79.8
+dec25,G1,project,Solar,Wind/solar,25.0
+dec25,G2,project,Solar,Wind/solar,42.0
+dec25,G3,project,Solar,Wind/solar,100.0
+dec25,G4,project,Solar,Wind/solar,20.0
+dec25,G5,project,Solar (DER),Distributed solar,1.52
+dec25,G6,project,Solar (DER),Distributed solar,1.0
+dec25,G11,project,Solar (DER),Distributed solar,1.38
+dec25,G14,project,Solar (DER),Distributed solar,1.5
+dec25,G15,project,Solar (DER),Distributed solar,4.96
+dec25,G16,project,Solar (DER),Distributed solar,1.54
+dec25,G17,project,Solar (DER),Distributed solar,0.4
+dec25,G18,project,Solar,Wind/solar,22.0
+dec25,G19,project,Solar (DER),Distributed solar,5.0
+dec25,H1,project,Battery Energy Storage System,Storage,10.0
+dec25,I1,project,Solar (DER),Distributed solar,1.4
+dec25,J1,project,Solar (DER),Distributed solar,5.0
+dec25,K1,project,Solar (DER),Distributed solar,10.0
+dec25,K4,project,Battery Energy Storage System,Storage,4.0
+dec25,L1,project,Solar,Wind/solar,100.0
+dec25,L2,project,Solar,Wind/solar,125.0
+dec25,M1,project,Solar,Wind/solar,90.5
+dec25,M2,project,Wind,Wind/solar,100.0
+dec25,N1,project,Solar,Wind/solar,240.0
+dec25,N2,project,Solar,Wind/solar,350.0
+dec25,N3,project,Solar,Wind/solar,200.0
+dec25,O1,project,Solar,Wind/solar,42.0
+dec25,O2,project,Solar,Wind/solar,20.0
+dec25,P1,project,Compressed-Air Energy Storage System,Storage,500.0
+dec25,Q1,project,Solar,Wind/solar,20.0
+dec25,Q2,project,Solar,Wind/solar,10.0
+dec25,R3,project,Solar,Wind/solar,100.0
+dec25,R6.1,site,BESS site,Storage,5.0
+dec25,R6.2,site,BESS site,Storage,3.0
+dec25,R6.3,site,BESS site,Storage,5.0
+dec25,R6.4,site,BESS site,Storage,5.0
+dec25,R6.11,site,BESS site,Storage,5.0
+dec25,R6.12,site,BESS site,Storage,5.0
+dec25,S1.1,site,BESS site,Storage,3.78
+dec25,S1.2,site,BESS site,Storage,3.6
+dec25,S1.3,site,BESS site,Storage,2.88
+dec25,S1.4,site,BESS site,Storage,4.8
+dec25,S1.5,site,BESS site,Storage,2.88
+dec25,S1.6,site,BESS site,Storage,4.8
+dec25,S1.7,site,BESS site,Storage,4.8
+dec25,S1.8,site,BESS site,Storage,4.8
+dec25,S1.9,site,BESS site,Storage,4.8
+dec25,S1.10,site,BESS site,Storage,4.8
+dec25,S1.11,site,BESS site,Storage,4.8
+dec25,S1.12,site,BESS site,Storage,4.8
+dec25,S1.13,site,BESS site,Storage,4.8
+dec25,S1.14,site,BESS site,Storage,4.8
+dec25,S1.15,site,BESS site,Storage,4.8
+dec25,S1.16,site,BESS site,Storage,4.8
+dec25,S1.17,site,BESS site,Storage,4.8
+dec25,S1.18,site,BESS site,Storage,4.8
+dec25,S1.19,site,BESS site,Storage,4.8
+dec25,S1.20,site,BESS site,Storage,4.8
+dec25,S1.21,site,BESS site,Storage,4.8
+dec25,S1.22,site,BESS site,Storage,4.8
+dec25,S1.23,site,BESS site,Storage,4.8
+dec25,S1.24,site,BESS site,Storage,4.8
+dec25,S1.25,site,BESS site,Storage,4.8
+dec25,S1.26,site,BESS site,Storage,4.8
+dec25,S1.27,site,BESS site,Storage,4.8
+dec25,S1.28,site,BESS site,Storage,4.8
+dec25,S1.29,site,BESS site,Storage,4.8
+dec25,S1.30,site,BESS site,Storage,4.8
+dec25,S1.31,site,BESS site,Storage,4.8
+dec25,S1.32,site,BESS site,Storage,4.8
+dec25,S1.33,site,BESS site,Storage,4.8
+dec25,S1.34,site,BESS site,Storage,4.8
+dec25,S1.35,site,BESS site,Storage,4.8
+dec25,S1.36,site,BESS site,Storage,4.8
+dec25,S1.37,site,BESS site,Storage,4.8
+dec25,S1.38,site,BESS site,Storage,4.8
+dec25,S1.39,site,BESS site,Storage,4.8
+dec25,S1.40,site,BESS site,Storage,4.8
+dec25,S1.41,site,BESS site,Storage,4.8
+dec25,S1.42,site,BESS site,Storage,4.8
+dec25,S1.43,site,BESS site,Storage,4.8
+dec25,S1.44,site,BESS site,Storage,4.8
+dec25,S1.45,site,BESS site,Storage,4.8
+dec25,S1.46,site,BESS site,Storage,4.8
+dec25,S1.47,site,BESS site,Storage,4.8
+dec25,S1.48,site,BESS site,Storage,4.8
+dec25,S1.49,site,BESS site,Storage,4.8
+dec25,S1.50,site,BESS site,Storage,4.8
+dec25,S1.51,site,BESS site,Storage,4.8
+dec25,S1.52,site,BESS site,Storage,4.8
+dec25,S1.53,site,BESS site,Storage,4.8
+dec25,S1.54,site,BESS site,Storage,4.8
+dec25,S1.55,site,BESS site,Storage,4.8
+dec25,S1.56,site,BESS site,Storage,4.8
+dec25,S1.57,site,BESS site,Storage,4.8
+dec25,S1.58,site,BESS site,Storage,4.8
+dec25,S1.59,site,BESS site,Storage,4.8
+dec25,S1.60,site,BESS site,Storage,4.8
+dec25,S1.61,site,BESS site,Storage,4.8
+dec25,S1.62,site,BESS site,Storage,4.8
+dec25,S1.63,site,BESS site,Storage,4.8
+dec25,S1.64,site,BESS site,Storage,4.8
+dec25,S1.65,site,BESS site,Storage,4.8
+dec25,S1.66,site,BESS site,Storage,4.8
+dec25,S1.67,site,BESS site,Storage,4.8
+dec25,S1.68,site,BESS site,Storage,4.8
+dec25,S1.69,site,BESS site,Storage,4.8
+dec25,S1.70,site,BESS site,Storage,4.8
+dec25,S1.71,site,BESS site,Storage,4.8
+dec25,S1.72,site,BESS site,Storage,4.8
+dec25,S1.73,site,BESS site,Storage,4.8
+dec25,S1.74,site,BESS site,Storage,4.8
+dec25,S1.75,site,BESS site,Storage,4.8
+dec25,S2.1,site,BESS site,Storage,4.896
+dec25,S2.2,site,BESS site,Storage,4.896
+dec25,S2.3,site,BESS site,Storage,4.896
+dec25,S2.4,site,BESS site,Storage,4.896
+dec25,S2.5,site,BESS site,Storage,4.896
+dec25,S2.6,site,BESS site,Storage,4.896
+dec25,S2.7,site,BESS site,Storage,4.896
+dec25,S2.8,site,BESS site,Storage,4.896
+dec25,S2.9,site,BESS site,Storage,4.896
+dec25,S2.10,site,BESS site,Storage,4.896
+dec25,S2.11,site,BESS site,Storage,4.896
+dec25,S2.12,site,BESS site,Storage,4.896
+dec25,S2.13,site,BESS site,Storage,4.896
+dec25,S2.14,site,BESS site,Storage,4.896
+dec25,S2.15,site,BESS site,Storage,4.896
+dec25,S2.16,site,BESS site,Storage,4.896
+dec25,S2.17,site,BESS site,Storage,4.896
+dec25,S2.18,site,BESS site,Storage,4.896
+dec25,S2.19,site,BESS site,Storage,4.896
+dec25,S2.20,site,BESS site,Storage,4.896
+dec25,S2.21,site,BESS site,Storage,4.896
+dec25,S2.22,site,BESS site,Storage,4.896
+dec25,S2.23,site,BESS site,Storage,4.896
+dec25,S2.24,site,BESS site,Storage,4.896
+dec25,S2.25,site,BESS site,Storage,4.896
+dec25,S2.26,site,BESS site,Storage,4.896
+dec25,S2.27,site,BESS site,Storage,4.896
+dec25,S2.28,site,BESS site,Storage,4.896
+dec25,S2.29,site,BESS site,Storage,4.896
+dec25,S2.30,site,BESS site,Storage,4.896
+dec25,S2.31,site,BESS site,Storage,4.896
+dec25,S2.32,site,BESS site,Storage,4.896
+dec25,S2.33,site,BESS site,Storage,4.896
+dec25,S2.34,site,BESS site,Storage,4.896
+dec25,S2.35,site,BESS site,Storage,4.896
+dec25,S2.36,site,BESS site,Storage,4.896
+dec25,S2.37,site,BESS site,Storage,4.896
+dec25,S2.38,site,BESS site,Storage,4.896
+dec25,S2.39,site,BESS site,Storage,4.896
+dec25,S2.40,site,BESS site,Storage,4.896
+dec25,S2.41,site,BESS site,Storage,4.896
+dec25,S2.42,site,BESS site,Storage,4.896
+dec25,S2.43,site,BESS site,Storage,4.896
+dec25,S2.44,site,BESS site,Storage,4.896
+dec25,S2.45,site,BESS site,Storage,4.896
+dec25,S2.46,site,BESS site,Storage,4.896
+dec25,S2.47,site,BESS site,Storage,4.896
+dec25,S2.48,site,BESS site,Storage,4.896
+dec25,S2.49,site,BESS site,Storage,4.896
+dec25,S2.50,site,BESS site,Storage,4.896
+dec25,S2.51,site,BESS site,Storage,4.896
+dec25,S2.52,site,BESS site,Storage,4.896
+dec25,S2.53,site,BESS site,Storage,4.896
+dec25,S2.54,site,BESS site,Storage,4.896
+dec25,S2.55,site,BESS site,Storage,4.896
+dec25,S2.56,site,BESS site,Storage,4.896
+dec25,S2.57,site,BESS site,Storage,4.896
+dec25,S2.58,site,BESS site,Storage,4.896
+dec25,S2.59,site,BESS site,Storage,4.896
+dec25,S2.60,site,BESS site,Storage,4.896
+dec25,S2.61,site,BESS site,Storage,4.896
+dec25,S2.62,site,BESS site,Storage,4.896
+dec25,S2.63,site,BESS site,Storage,4.896
+dec25,S2.64,site,BESS site,Storage,4.896
+dec25,S2.65,site,BESS site,Storage,4.896
+dec26,B4,project,Solar,Wind/solar,250.0
+dec26,B5,project,Solar,Wind/solar,200.0
+dec26,B6,project,Solar,Wind/solar,100.0
+dec26,B7,project,Solar,Wind/solar,200.0
+dec26,C1,project,Solar,Wind/solar,223.0
+dec26,C2,project,Solar,Wind/solar,250.0
+dec26,D3,project,Solar,Wind/solar,20.0
+dec26,E3,project,Solar,Wind/solar,180.0
+dec26,E9,project,Wind,Wind/solar,290.7
+dec26,F1,project,Solar,Wind/solar,50.0
+dec26,F2,project,Solar,Wind/solar,180.0
+dec26,F3,project,Solar,Wind/solar,200.0
+dec26,F4,project,Solar,Wind/solar,79.8
+dec26,F5,project,Battery storage,Storage,120.0
+dec26,G1,project,Solar,Wind/solar,20.0
+dec26,G4,project,Solar,Wind/solar,20.0
+dec26,G5,project,Solar (DER),Distributed solar,1.5
+dec26,G6,project,Solar (DER),Distributed solar,1.0
+dec26,G11,project,Solar (DER),Distributed solar,1.37
+dec26,G14,project,Solar (DER),Distributed solar,1.5
+dec26,G15,project,Solar (DER),Distributed solar,1.3
+dec26,G16,project,Solar (DER),Distributed solar,1.54
+dec26,G18,project,Solar,Wind/solar,22.0
+dec26,G19,project,Solar (DER),Distributed solar,5.0
+dec26,G20,project,Solar (DER),Distributed solar,4.95
+dec26,G21,project,Solar (DER),Distributed solar,5.0
+dec26,G22,project,Solar (DER),Distributed solar,1.5
+dec26,G26,project,Battery storage,Storage,5.0
+dec26,G27,project,Solar (DER),Distributed solar,2.0
+dec26,G28,project,Battery storage,Storage,30.0
+dec26,J1,project,Solar (DER),Distributed solar,5.0
+dec26,K1,project,Solar (DER),Distributed solar,10.0
+dec26,L1,project,Solar,Wind/solar,100.0
+dec26,L2,project,Solar,Wind/solar,125.0
+dec26,L3,project,Solar,Wind/solar,130.0
+dec26,M1,project,Solar,Wind/solar,64.0
+dec26,M2,project,Wind,Wind/solar,100.0
+dec26,N1,project,Solar,Wind/solar,240.0
+dec26,N3,project,Solar,Wind/solar,200.0
+dec26,N4,project,Solar,Wind/solar,100.0
+dec26,N5,project,Battery storage,Storage,125.0
+dec26,O2,project,Solar,Wind/solar,20.0
+dec26,P1,project,Compressed-air storage,Storage,500.0
+dec26,Q1,project,Solar,Wind/solar,20.0
+dec26,Q2,project,Solar,Wind/solar,10.0
+dec26,T1,project,Battery storage,Storage,20.0
+dec26,U1,project,Battery storage,Storage,300.0
+dec26,U2,project,Battery storage,Storage,150.0
+dec26,U3,project,Battery storage,Storage,300.0
+dec26,V1,project,CO2 storage,Storage,125.0
+dec26,W1,project,Battery storage,Storage,79.9
+dec26,X1,project,Battery storage,Storage,170.0
+dec26,X2,project,Battery storage,Storage,250.0
+dec26,Y1,project,Battery storage,Storage,302.0
+dec26,Z1,project,Battery storage,Storage,200.0
+dec26,Z2,project,Battery storage,Storage,75.0
+dec26,Z3,project,Battery storage,Storage,200.0
+dec26,AA1,project,Solar,Wind/solar,20.0
+dec26,AA2,project,Solar,Wind/solar,20.0
+dec26,AA3,project,Solar + storage (DER),Distributed solar,5.0
+dec26,AA4,project,Solar,Wind/solar,20.0
+dec26,AA5,project,Solar,Wind/solar,12.5
+dec26,AA6,project,Solar,Wind/solar,40.0
+dec26,AB1,project,Wind,Wind/solar,100.0
+dec26,AC1,project,Wind,Wind/solar,162.0
+dec26,AD1,project,Solar,Wind/solar,90.0
+dec26,AD2,project,Solar,Wind/solar,160.0
+dec26,AE1,project,Solar,Wind/solar,83.0
+dec26,AF1,project,Solar,Wind/solar,199.5
+dec26,R6.1,site,BESS site,Storage,5.0
+dec26,R6.2,site,BESS site,Storage,3.0
+dec26,R6.3,site,BESS site,Storage,5.0
+dec26,R6.4,site,BESS site,Storage,5.0
+dec26,R6.11,site,BESS site,Storage,5.0
+dec26,R6.12,site,BESS site,Storage,5.0
+dec26,R6.13,site,BESS site,Storage,2.0
+dec26,R6.14,site,BESS site,Storage,5.0
+dec26,R6.15,site,BESS site,Storage,5.0
+dec26,R6.16,site,BESS site,Storage,5.0
+dec26,R6.17,site,BESS site,Storage,5.0
+dec26,R6.18,site,BESS site,Storage,5.0
+dec26,R6.19,site,BESS site,Storage,5.0
+dec26,R6.20,site,BESS site,Storage,5.0
+dec26,R6.21,site,BESS site,Storage,5.0
+dec26,R6.22,site,BESS site,Storage,5.0
+dec26,R6.23,site,BESS site,Storage,5.0
+dec26,R6.24,site,BESS site,Storage,5.0
+dec26,R6.25,site,BESS site,Storage,5.0
+dec26,S1.1,site,BESS site,Storage,3.78
+dec26,S1.2,site,BESS site,Storage,3.6
+dec26,S1.4,site,BESS site,Storage,4.8
+dec26,S1.5,site,BESS site,Storage,2.88
+dec26,S1.6,site,BESS site,Storage,4.8
+dec26,S1.9,site,BESS site,Storage,4.8
+dec26,S1.11,site,BESS site,Storage,4.8
+dec26,S1.12,site,BESS site,Storage,4.8
+dec26,S1.13,site,BESS site,Storage,4.8
+dec26,S1.14,site,BESS site,Storage,4.8
+dec26,S1.15,site,BESS site,Storage,4.8
+dec26,S1.16,site,BESS site,Storage,4.8
+dec26,S1.17,site,BESS site,Storage,4.8
+dec26,S1.18,site,BESS site,Storage,4.8
+dec26,S1.19,site,BESS site,Storage,4.8
+dec26,S1.20,site,BESS site,Storage,4.8
+dec26,S1.21,site,BESS site,Storage,4.8
+dec26,S1.22,site,BESS site,Storage,4.8
+dec26,S1.23,site,BESS site,Storage,4.8
+dec26,S1.24,site,BESS site,Storage,4.8
+dec26,S1.25,site,BESS site,Storage,4.8
+dec26,S1.26,site,BESS site,Storage,4.8
+dec26,S1.29,site,BESS site,Storage,4.8
+dec26,S1.30,site,BESS site,Storage,4.8
+dec26,S1.38,site,BESS site,Storage,4.8
+dec26,S1.39,site,BESS site,Storage,4.8
+dec26,S1.40,site,BESS site,Storage,4.8
+dec26,S1.41,site,BESS site,Storage,4.8
+dec26,S1.42,site,BESS site,Storage,4.8
+dec26,S1.45,site,BESS site,Storage,4.8
+dec26,S1.46,site,BESS site,Storage,4.8
+dec26,S1.51,site,BESS site,Storage,4.8
+dec26,S1.52,site,BESS site,Storage,4.8
+dec26,S1.53,site,BESS site,Storage,4.8
+dec26,S1.54,site,BESS site,Storage,4.8
+dec26,S1.55,site,BESS site,Storage,4.8
+dec26,S1.60,site,BESS site,Storage,4.8
+dec26,S1.63,site,BESS site,Storage,4.8
+dec26,S1.72,site,BESS site,Storage,4.8
+dec26,S1.73,site,BESS site,Storage,4.8
+dec26,S1.75,site,BESS site,Storage,4.8
+dec26,S1.76,site,BESS site,Storage,4.896
+dec26,S1.77,site,BESS site,Storage,4.896
+dec26,S1.78,site,BESS site,Storage,4.896
+dec26,S1.79,site,BESS site,Storage,4.896
+dec26,S1.80,site,BESS site,Storage,4.896
+dec26,S1.81,site,BESS site,Storage,4.896
+dec26,S1.82,site,BESS site,Storage,4.896
+dec26,S1.83,site,BESS site,Storage,4.896
+dec26,S1.84,site,BESS site,Storage,4.896
+dec26,S2.5,site,BESS site,Storage,4.896
+dec26,S2.6,site,BESS site,Storage,4.896
+dec26,S2.8,site,BESS site,Storage,4.896
+dec26,S2.9,site,BESS site,Storage,4.896
+dec26,S2.12,site,BESS site,Storage,4.896
+dec26,S2.13,site,BESS site,Storage,4.896
+dec26,S2.14,site,BESS site,Storage,4.896
+dec26,S2.18,site,BESS site,Storage,4.896
+dec26,S2.19,site,BESS site,Storage,4.896
+dec26,S2.20,site,BESS site,Storage,4.896
+dec26,S2.22,site,BESS site,Storage,4.896
+dec26,S2.23,site,BESS site,Storage,4.896
+dec26,S2.24,site,BESS site,Storage,4.896
+dec26,S2.25,site,BESS site,Storage,4.896
+dec26,S2.26,site,BESS site,Storage,4.896
+dec26,S2.27,site,BESS site,Storage,4.896
+dec26,S2.28,site,BESS site,Storage,4.896
+dec26,S2.29,site,BESS site,Storage,4.896
+dec26,S2.30,site,BESS site,Storage,4.896
+dec26,S2.31,site,BESS site,Storage,4.896
+dec26,S2.32,site,BESS site,Storage,4.896
+dec26,S2.33,site,BESS site,Storage,4.896
+dec26,S2.37,site,BESS site,Storage,4.896
+dec26,S2.38,site,BESS site,Storage,4.896
+dec26,S2.39,site,BESS site,Storage,4.896
+dec26,S2.40,site,BESS site,Storage,4.896
+dec26,S2.41,site,BESS site,Storage,4.896
+dec26,S2.42,site,BESS site,Storage,4.896
+dec26,S2.43,site,BESS site,Storage,4.896
+dec26,S2.44,site,BESS site,Storage,4.896
+dec26,S2.50,site,BESS site,Storage,4.896
+dec26,S2.51,site,BESS site,Storage,4.896

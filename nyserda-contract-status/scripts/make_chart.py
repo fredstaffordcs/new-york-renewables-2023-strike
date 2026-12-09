@@ -38,6 +38,7 @@ from pathlib import Path
 SP = str(Path(__file__).resolve().parents[1] / "output") + "/"
 rows = pd.read_pickle(SP + "rows_nypa.pkl")      # NYSERDA rows + nypa_partner flag
 nypa = pd.read_pickle(SP + "nypa_only.pkl")      # NYPA projects with no active NYSERDA contract
+nypa_dropped = pd.read_pickle(SP + "nypa_dropped.pkl")  # wind/solar NYPA listed earlier and later dropped
 years = ["Pre-2017"] + [str(y) for y in range(2017, 2026)]
 labels = ["Pre-2017*"] + [str(y) for y in range(2017, 2026)]
 
@@ -71,11 +72,12 @@ assert rows[rows.status == "Under Construction"].is_rebid.all()
 PARTNER_MW = rows[rows.nypa_partner].mw.sum()
 NYPA_NEW_MW = nypa[nypa.kind == "new"].mw.sum()
 NYPA_REV_MW = nypa[nypa.kind == "revived"].mw.sum()
+NYPA_DROP_MW = nypa_dropped.mw.sum()
 partner_by_year = [rows[(rows.year == y) & rows.nypa_partner].mw.sum() for y in years]
 
 fig = plt.figure(figsize=(11, 7.4), dpi=300)
 fig.patch.set_facecolor(SURFACE)
-AX_BOTTOM, AX_H = 0.225, 0.42
+AX_BOTTOM, AX_H = 0.24, 0.405
 ax = fig.add_axes([0.085, AX_BOTTOM, 0.885, AX_H])
 ax.set_facecolor(SURFACE)
 
@@ -135,8 +137,17 @@ ax.bar(NX, NYPA_REV_MW, width=bar_w, bottom=NYPA_NEW_MW, color=NYPA, hatch=HATCH
        edgecolor=NYPA_HATCH, linewidth=0, zorder=3)
 ax.bar(NX, NYPA_REV_MW, width=bar_w, bottom=NYPA_NEW_MW, fill=False,
        edgecolor=SURFACE, linewidth=1.1, zorder=3.5)
-ax.text(NX, NYPA_NEW_MW + NYPA_REV_MW + 90, f"{NYPA_NEW_MW + NYPA_REV_MW:,.0f}",
-        ha="center", va="bottom", fontsize=9.5, color=TEXT_SECONDARY)
+# dropped by NYPA: ghost segment above the live NYPA column (not NYSERDA status; LOIs, not contracts)
+NYPA_TOP = NYPA_NEW_MW + NYPA_REV_MW
+ax.bar(NX, NYPA_DROP_MW, width=bar_w, bottom=NYPA_TOP, color=SURFACE, hatch="..",
+       edgecolor=TEXT_MUTED, linewidth=0, zorder=3)
+ax.bar(NX, NYPA_DROP_MW, width=bar_w, bottom=NYPA_TOP, fill=False, edgecolor=TEXT_MUTED,
+       linewidth=1.1, linestyle=(0, (3, 2)), zorder=3.5)
+ax.text(NX - bar_w / 2 - 0.06, NYPA_TOP, f"{NYPA_TOP:,.0f}", ha="right", va="center", fontsize=9.5,
+        color=TEXT_SECONDARY, zorder=6)
+ax.text(NX + bar_w / 2 + 0.07, NYPA_TOP + NYPA_DROP_MW / 2,
+        f"{NYPA_DROP_MW:,.0f} MW\ndropped from\nearlier NYPA\nplans\u00a7", ha="left", va="center",
+        fontsize=8, color=TEXT_SECONDARY, fontweight="bold", linespacing=1.1, zorder=6)
 for yc, txt in [(NYPA_NEW_MW / 2, f"{NYPA_NEW_MW:,.0f} MW\nnew sites"),
                 (NYPA_NEW_MW + NYPA_REV_MW / 2, f"{NYPA_REV_MW:,.0f} MW at\nex-NYSERDA\nsites")]:
     ax.text(NX + bar_w / 2 + 0.07, yc, txt, ha="left", va="center", fontsize=8,
@@ -213,9 +224,9 @@ fig.add_artist(plt.Line2D([0.085, 0.97], [0.735, 0.735], color=RULE,
                           linewidth=1, transform=fig.transFigure))
 
 # ---- footer ----
-fig.add_artist(plt.Line2D([0.085, 0.97], [0.125, 0.125], color=RULE,
+fig.add_artist(plt.Line2D([0.085, 0.97], [0.142, 0.142], color=RULE,
                           linewidth=1, transform=fig.transFigure))
-fig.text(0.085, 0.107,
+fig.text(0.085, 0.124,
          "By Fred Stafford, @fredstaffordcs, PublicPowerReview.org  \u2022  chart assembled with Claude",
          fontsize=9, color=TEXT_MUTED, ha="left")
 foot = [
@@ -229,9 +240,11 @@ foot = [
     "NYSERDA bid rosters); add-ons to active awards aren't hatched.",
     "\u2021NYPA dashboard & draft plan (12/8/2026), utility-scale wind & solar; excludes storage and distributed solar. Most entries are "
     "non-binding letters of intent; most NYSERDA matches inferred.",
+    f"\u00a7Dotted: utility-scale wind & solar listed in a NYPA plan or draft since Oct. 2024 and later dropped "
+    f"({NYPA_DROP_MW:,.0f} MW, 18 projects, MW as last listed). Some continue without NYPA; see the NYPA review workbook.",
 ]
 for k, line in enumerate(foot):
-    fig.text(0.085, 0.088 - 0.0175 * k, line, fontsize=7.5, color=TEXT_MUTED, ha="left")
+    fig.text(0.085, 0.105 - 0.0175 * k, line, fontsize=7.5, color=TEXT_MUTED, ha="left")
 
 out_path = SP + "ny_tier1_operating_chart.png"
 fig.savefig(out_path, facecolor=SURFACE, dpi=300)
