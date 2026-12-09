@@ -205,7 +205,7 @@ fig.text(L, 0.972, "NEW YORK POWER AUTHORITY  ·  RENEWABLES PIPELINE", fontsize
          fontweight="bold", va="top")
 fig.text(L, 0.951, "NYPA's renewables are mostly years away,", fontsize=19, fontweight="bold",
          color=TEXT_PRIMARY, va="top")
-fig.text(L, 0.921, "and the dates keep slipping", fontsize=19, fontweight="bold", color=TEXT_PRIMARY, va="top")
+fig.text(L, 0.921, "as dates slip across New York", fontsize=19, fontweight="bold", color=TEXT_PRIMARY, va="top")
 fig.text(L, 0.884,
          f"NYPA's Dec. 2026 draft plan lists {N_ENTRIES} projects and storage portfolios, {TOTAL:,.0f} MW in all.\n"
          f"None is operating, and only {100 * BY2028 / TOTAL:.0f}% of the capacity is due by the end of 2028.",
@@ -214,11 +214,11 @@ fig.text(L, 0.884,
 tiles = [(f"{TOTAL / 1000:.1f} GW", "listed, none operating"),
          (f"{100 * CODEV_SHARE:.0f}%", "co-developed with\nprivate partners"),
          ("1 project", "under construction\n(20 MW)"),
-         (f"{N_SLIP} of {N_CAR}", f"projects' dates slipped in a\nyear, ~{MEAN_SLIP_Q * 3:.0f} months on average")]
+         (f"{N_SLIP} of {N_CAR}", f"slipped ~{MEAN_SLIP_Q * 3:.0f} months in a year;\nNYISO queue slips: ~16 months")]
 tw = (W - 0.7) / 4
 for i, (big, small) in enumerate(tiles):
     x = 0.35 + i * tw
-    fig.text(x / W, 0.828, big, fontsize=17, fontweight="bold", color=CODEV if i != 3 else "#a83f3f", va="top")
+    fig.text(x / W, 0.828, big, fontsize=17, fontweight="bold", color=CODEV if i != 3 else TEXT_PRIMARY, va="top")
     fig.text(x / W, 0.797, small, fontsize=8, color=TEXT_SECONDARY, va="top", linespacing=1.15)
 fig.add_artist(plt.Line2D([L, 1 - L], [0.768, 0.768], color=RULE, lw=1, transform=fig.transFigure))
 
