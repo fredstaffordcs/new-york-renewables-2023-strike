@@ -112,7 +112,10 @@ These are unresolved and should be resolved explicitly rather than silently:
 - **Watchlist:** Excelsior (#3) is In Service in NYISO but still Under Development in NYSERDA; High Bridge (#27)
   has a withdrawn queue position but a live contract; South Ripley (#25) and Orleans / Hemlock Ridge (#90) have
   cancelled contracts but active queue positions; Cider Solar (#2) keeps slipping its in-service date; Mohawk (#40)
-  withdrew from the queue on 10/31/2026 while NYPA's draft keeps it (M1) at a reduced 64 MW.
+  withdrew from the queue on 10/31/2026 while NYPA's draft keeps it (M1) at a reduced 64 MW, completion Q4 2031 -
+  likely re-entering the queue at the smaller size. Watch for a ~64 MW request at St. Johnsville - Marshville 115 kV.
+  The M1 match tier stays Strong inferred; match confidence (which project) and project status (at risk) are tracked
+  separately.
 - **Pending price adjustments** on Flat Stone, Grassy Knoll, Hills and Watkins Road.
 - **Unpublished strikes:** RESRFP24-1, and RESRFP25-1 wind and solar.
 - **NYPA matches** remain unconfirmed for all Plan-flagged and Strong inferred rows.
