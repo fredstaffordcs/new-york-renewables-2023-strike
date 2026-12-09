@@ -55,7 +55,14 @@ ud = se[se.status_20260930 == "Under Development"]
 se_n, se_s = len(ud), int((ud.delivery_year_20260930 > ud.delivery_year_20251125).sum())
 se_canc = se[se.status_20260930.str.startswith("Canc", na=False)].mw.sum() / se.mw.sum()
 n_canc = int(se.status_20260930.str.startswith("Canc", na=False).sum())
-NYSERDA_PROGRAM_CANC = 0.58                       # share of awarded Tier 1 MW cancelled, main chart
+# Tier 1 awards made since 2023 (RESRFP23-1, 24-1, 25-1 and BRRFP23-1), status as of 9/30/2026
+cur = pd.read_csv(D / "nyserda_20260930.csv")
+cur["mw"] = pd.to_numeric(cur["New Renewable Capacity (MW)"].astype(str).str.replace(",", ""), errors="coerce")
+s23 = cur[cur["Solicitation Name"].isin(["RESRFP23-1", "RESRFP24-1", "RESRFP25-1", "BRRFP23-1"])]
+s23_canc = s23["Project Status"].str.startswith("Canc", na=False)
+S23_SHARE = s23[s23_canc].mw.sum() / s23.mw.sum()
+s23_n, s23_nc, s23_op = len(s23), int(s23_canc.sum()), int((s23["Project Status"] == "Operational").sum())
+assert (s23_n, s23_nc) == (63, 6)
 
 assert (nypa_s, nyiso_s, se_s) == (19, 59, 29)
 print(f"NYPA {nypa_s}/{nypa_n} mean {nypa_mean:.1f} mo | NYISO {nyiso_s}/{nyiso_n} mean {nyiso_mean:.1f} mo "
@@ -120,7 +127,8 @@ drop_rows = [
     ("NYISO queue", "Oct. 2025 → Oct. 2026", nyiso_wd, NYISO_C, f"{nyiso_live} of {len(ny)} reached service"),
     ("NYISO queue", "spring 2025 → Oct. 2026 (17 months)", NYISO_17MO_WD, NYISO_C, ""),
     ("NYSERDA contracts", "Nov. 2025 → Sept. 2026", se_canc, NYSERDA_C, f"{n_canc} of {len(se)} contracts cancelled"),
-    ("NYSERDA contracts", "all Tier 1 awards since 2017", NYSERDA_PROGRAM_CANC, LONG_C, ""),
+    ("NYSERDA contracts", "all Tier 1 awards since 2023", S23_SHARE, LONG_C,
+     f"{s23_nc} of {s23_n} contracts cancelled · {s23_op} operating"),
 ]
 hbars([AXL, 0.19, AXW, 0.29], drop_rows, 1.0, pct,
       "Share of capacity dropped, withdrawn or cancelled",
