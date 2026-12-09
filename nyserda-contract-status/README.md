@@ -66,4 +66,4 @@ python scripts/make_nypa_social.py
 Outputs are written to `output/`: the chart PNG, `ny_renewable_status_by_round.csv`, and the companion NYPA chart (`nypa_pipeline_chart.png`, with `nypa_pipeline_flows.csv`). Intermediate `.pkl` files also land there and need not be committed.
 
 ### Industry comparison (`scripts/make_industry_compare.py`)
-Sets NYPA's one-year date slips and drops against the NYISO interconnection queue (Oct-2025 vs Oct-2026 files, `data/nyiso_queue_oct2025_oct2026.csv`) and NYSERDA Tier 1 contracts (6/11/2026 vs 9/30/2026 datasets, `data/nyserda_delivery_year_jun_sep2026.csv`). Output: `output/ny_pipeline_comparison_social.png`. Windows differ by source and are labelled on each bar.
+Sets NYPA's one-year date slips and drops against the NYISO interconnection queue (Oct-2025 vs Oct-2026 files, `data/nyiso_queue_oct2025_oct2026.csv`) and NYSERDA Tier 1 contracts (11/25/2025 dataset, from an Internet Archive copy, vs 9/30/2026, `data/nyserda_delivery_year_nov2025_sep2026.csv`). Output: `output/ny_pipeline_comparison_social.png`. Windows differ by source and are labelled on each bar.

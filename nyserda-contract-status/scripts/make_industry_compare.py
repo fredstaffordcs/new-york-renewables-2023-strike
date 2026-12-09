@@ -6,8 +6,8 @@ Inputs (all in data/):
   nypa_plan_snapshots.csv                NYPA wind/solar carried / dropped by plan document
   nyiso_queue_oct2025_oct2026.csv        every NYISO generation/storage position active in the
                                          Oct-2025 queue file, matched to the Oct-2026 file
-  nyserda_delivery_year_jun_sep2026.csv  Tier 1 contracts Under Development on 6/11/2026,
-                                         matched to the 9/30/2026 dataset
+  nyserda_delivery_year_nov2025_sep2026.csv  Tier 1 contracts Under Development in the 11/25/2025
+                                         dataset (archived copy), matched to the 9/30/2026 dataset
 Longer-run figures (NYISO spring 2025 -> Oct 2026, NYSERDA programme cancellations) are computed
 in nyiso_year.py and make_chart.py and are entered below as constants with their sources.
 """
@@ -50,13 +50,14 @@ nyiso_live = int((ny.status == "In service").sum())
 NYISO_17MO_WD = 21553 / 45867                     # spring-2025 file -> Oct-2026 file
 
 # ---------- NYSERDA ----------
-se = pd.read_csv(D / "nyserda_delivery_year_jun_sep2026.csv")
+se = pd.read_csv(D / "nyserda_delivery_year_nov2025_sep2026.csv")
 ud = se[se.status_20260930 == "Under Development"]
-se_n, se_s = len(ud), int((ud.delivery_year_20260930 > ud.delivery_year_20260611).sum())
-se_canc = se[se.status_20260930 == "Cancelled"].mw.sum() / se.mw.sum()
+se_n, se_s = len(ud), int((ud.delivery_year_20260930 > ud.delivery_year_20251125).sum())
+se_canc = se[se.status_20260930.str.startswith("Canc", na=False)].mw.sum() / se.mw.sum()
+n_canc = int(se.status_20260930.str.startswith("Canc", na=False).sum())
 NYSERDA_PROGRAM_CANC = 0.58                       # share of awarded Tier 1 MW cancelled, main chart
 
-assert (nypa_s, nyiso_s, se_s) == (19, 59, 21)
+assert (nypa_s, nyiso_s, se_s) == (19, 59, 29)
 print(f"NYPA {nypa_s}/{nypa_n} mean {nypa_mean:.1f} mo | NYISO {nyiso_s}/{nyiso_n} mean {nyiso_mean:.1f} mo "
       f"wd {nyiso_wd:.3f} | NYSERDA {se_s}/{se_n} canc {se_canc:.3f}")
 
@@ -105,7 +106,7 @@ slip_rows = [
      f"{nypa_s} of {nypa_n} · avg. {nypa_mean:.0f} months later"),
     ("NYISO queue", "Oct. 2025 → Oct. 2026 queue files", nyiso_s / nyiso_n, NYISO_C,
      f"{nyiso_s} of {nyiso_n} · avg. {nyiso_mean:.0f} months later"),
-    ("NYSERDA contracts", "June → Sept. 2026 (one quarter)", se_s / se_n, NYSERDA_C,
+    ("NYSERDA contracts", "Nov. 2025 → Sept. 2026 datasets", se_s / se_n, NYSERDA_C,
      f"{se_s} of {se_n} · mostly one year later"),
 ]
 hbars([AXL, 0.6, AXW, 0.15], slip_rows, 1.0, pct,
@@ -118,7 +119,7 @@ drop_rows = [
      f"{100 * NYPA_ALREADY_WD / NYPA_DROP_MW:.0f}% had already left the queue"),
     ("NYISO queue", "Oct. 2025 → Oct. 2026", nyiso_wd, NYISO_C, f"{nyiso_live} of {len(ny)} reached service"),
     ("NYISO queue", "spring 2025 → Oct. 2026 (17 months)", NYISO_17MO_WD, NYISO_C, ""),
-    ("NYSERDA contracts", "June → Sept. 2026 (one quarter)", se_canc, NYSERDA_C, ""),
+    ("NYSERDA contracts", "Nov. 2025 → Sept. 2026", se_canc, NYSERDA_C, f"{n_canc} of {len(se)} contracts cancelled"),
     ("NYSERDA contracts", "all Tier 1 awards since 2017", NYSERDA_PROGRAM_CANC, LONG_C, ""),
 ]
 hbars([AXL, 0.19, AXW, 0.29], drop_rows, 1.0, pct,
@@ -130,10 +131,10 @@ fy = 0.142
 fig.add_artist(plt.Line2D([L, 1 - L], [fy, fy], color=RULE, lw=1, transform=fig.transFigure))
 foot = [
     "Sources: NYPA Renewables Strategic Plan (Dec. 2025) and Public Comment Draft (12/8/2026); NYISO Interconnection Queue",
-    "files (10/31/2025, 10/31/2026 and spring 2025 versions); NYSERDA Large-Scale Renewable Projects dataset (6/11/2026 and",
-    "9/30/2026). NYISO: generation and storage positions only; queue dates are self-reported and often lag reality, so the",
-    "36% is a floor. NYSERDA: Tier 1 land-based contracts; dates are given only as years. NYPA: projects whose dates appear in",
-    "both plans; dropped share counts wind and solar only. Nationally, LBNL finds 13% of 2000–19 queue capacity was built.",
+    "files (spring 2025, 10/31/2025, 10/31/2026); NYSERDA Large-Scale Renewable Projects dataset (data through 11/25/2025, via",
+    "the Internet Archive, and 9/30/2026). NYISO: generation and storage positions; queue dates are self-reported and often",
+    "lag reality, so the 36% is a floor. NYSERDA: Tier 1 contracts (incl. one in Pennsylvania); dates are given only as years.",
+    "NYPA: projects in both plans; dropped share counts wind and solar only. Nationally, LBNL finds 13% of 2000–19 queue MW was built.",
 ]
 for k, line in enumerate(foot):
     fig.text(L, fy - 0.012 - 0.0135 * k, line, fontsize=7, color=TEXT_MUTED, va="top")
