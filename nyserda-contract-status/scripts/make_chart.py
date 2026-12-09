@@ -194,9 +194,9 @@ fig.text(0.085, 0.965, "NYSERDA & NYPA RENEWABLES SUPPORT  ·  NEW YORK STATE",
          fontsize=9, color=TEXT_MUTED, ha="left", va="top", fontweight="bold")
 fig.text(0.97, 0.965, "DATA AS OF", fontsize=9, color=TEXT_MUTED, ha="right", va="top",
          fontweight="bold")
-for _k, (_lab, _dt) in enumerate([("NYSERDA", "Sept. 30, 2026"),
-                                  ("NYISO", "Oct. 31, 2026"),
-                                  ("NYPA", "Dec. 8, 2026")]):
+for _k, (_lab, _dt) in enumerate([("NYSERDA", "09/30/26"),
+                                  ("NYISO", "10/31/26"),
+                                  ("NYPA", "12/08/26")]):
     fig.text(0.97, 0.9455 - 0.0165 * _k, f"{_lab}: {_dt}", fontsize=9, color=TEXT_MUTED,
              ha="right", va="top")
 fig.text(0.085, 0.935, "New York has put a lot of state support behind renewables",
