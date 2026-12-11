@@ -1,0 +1,102 @@
+q,name,tech,mw,sheet,status,cod0,cod1,slip_mo,nypa_code,nyserda_contract,nypa,nyserda,group
+276,Homer Solar Energy Center,Solar,90.0,serial,Still active,2026.25,2028.4166666666667,26.00000000000091,,Homer Solar Energy Center,False,True,NYSERDA only
+495,Mohawk Solar,Solar,90.5,serial,Withdrawn,2027.8333333333333,,,M1,,True,False,NYPA only
+519,Canisteo Wind,Land-based wind,290.7,serial,Still active,2027.9166666666667,2028.3333333333333,4.999999999998181,E9,Canisteo Wind Energy Center,True,True,NYPA + NYSERDA
+521,Bull Run II Wind,Land-based wind,449.0,serial,Withdrawn,2028.3333333333333,,,E8,,True,False,NYPA only
+535,Riverhead Solar 2,Solar,36.0,serial,Still active,2027.0,2028.0,12.0,,,False,False,Neither
+545,Sky High Solar,Solar,20.0,serial,Withdrawn,2026.9166666666667,,,,,False,False,Neither
+564,Rock District Solar,Solar,20.0,serial,Still active,2027.0833333333333,2027.0833333333333,0.0,,,False,False,Neither
+571,Heritage Wind,Land-based wind,126.0,serial,Still active,2026.6666666666667,2027.75,12.99999999999909,,"Heritage Wind, LLC",False,True,NYSERDA only
+572,Greene County 1,Solar,20.0,serial,Still active,2027.4166666666667,2028.6666666666667,15.0,Q1,,True,False,NYPA only
+573,Greene County 2,Solar,10.0,serial,Still active,2027.4166666666667,2027.4166666666667,0.0,Q2,,True,False,NYPA only
+575,Little Pond Solar,Solar,20.0,serial,Still active,2027.6666666666667,2027.6666666666667,0.0,,,False,False,Neither
+581,Hills Solar,Solar,20.0,serial,Still active,2026.9166666666667,2028.25,15.99999999999909,,Hills Solar,False,True,NYSERDA only
+584,Dog Corners Solar,Solar,20.0,serial,Still active,2026.25,2027.0,9.0,,Dog Corners Solar,False,True,NYSERDA only
+586,Watkins Rd Solar,Solar,20.0,serial,Still active,2027.0833333333333,2027.0833333333333,0.0,,Watkins Road Solar,False,True,NYSERDA only
+590,Scipio Solar,Solar,18.0,serial,Still active,2026.9166666666667,2027.6666666666667,9.0,,Scipio Solar,False,True,NYSERDA only
+591,Highview Solar,Solar,20.0,serial,Withdrawn,2026.8333333333333,,,,Highview Solar,False,True,NYSERDA only
+592,Niagara Solar,Solar,20.0,serial,Withdrawn,2026.9166666666667,,,,Niagara Solar,False,True,NYSERDA only
+596,Alle Catt II Wind,Land-based wind,339.1,serial,Still active,2026.9166666666667,2026.9166666666667,0.0,,Alle-Catt Wind,False,True,NYSERDA only
+617,Watkins Glen Solar,Solar,50.0,serial,Still active,2028.25,2028.25,0.0,F1,,True,False,NYPA only
+620,Gateway Solar Energy Center,Solar,180.0,serial,Still active,2028.25,2028.25,0.0,F2,,True,False,NYPA only
+637,Flint Mine Solar,Solar,100.0,serial,Still active,2026.3333333333333,2028.25,23.00000000000091,,,False,False,Neither
+644,Columbia County 1,Solar,60.0,serial,Still active,2027.0833333333333,2027.0833333333333,0.0,O1,Shepherd's Run Solar Project,True,True,NYPA + NYSERDA
+670,SunEast Skyline Solar LLC,Solar,20.0,serial,Still active,2028.25,2028.25,0.0,,Skyline Solar,False,True,NYSERDA only
+704,Bear Ridge Solar,Solar,100.0,serial,Still active,2027.25,2028.25,12.0,,Bear Ridge Solar,False,True,NYSERDA only
+706,High Bridge Wind,Land-based wind,100.8,serial,Withdrawn,2026.8333333333333,,,,High Bridge Wind,False,True,NYSERDA only
+710,Horseshoe Solar,Solar,180.0,serial,Still active,2028.3333333333333,2028.3333333333333,0.0,E3,Horseshoe Solar Energy Center,True,True,NYPA + NYSERDA
+716,Moraine Solar Energy Center,Solar,93.5,serial,Still active,2028.6666666666667,2028.6666666666667,0.0,,Moraine Solar Energy Center,False,True,NYSERDA only
+720,Trelina Solar Energy Center,Solar,79.8,serial,Still active,2028.25,2028.25,0.0,F4,"Trelina Solar Energy Center, LLC",True,True,NYPA + NYSERDA
+721,Excelsior Energy Center,Solar,280.0,serial,In service,2026.8333333333333,,,,Excelsior Energy Center LLC,False,True,NYSERDA only
+734,Ticonderoga Solar,Solar,20.0,serial,Still active,2026.9166666666667,2026.9166666666667,0.0,,ELP Ticonderoga Solar,False,True,NYSERDA only
+774,Tracy Solar Energy Center,Solar,119.0,serial,Still active,2028.8333333333333,2028.9166666666667,1.000000000001819,,Tracy Solar Energy Center,False,True,NYSERDA only
+777,White Creek Solar,Solar,135.0,serial,Still active,2028.4166666666667,2028.4166666666667,0.0,,"White Creek Solar, LLC",False,True,NYSERDA only
+783,South Ripley Solar and BESS,Solar + storage,270.0,serial,Still active,2027.9166666666667,2027.9166666666667,0.0,C2,South Ripley Solar,True,True,NYPA + NYSERDA
+800,Rich Road Solar Energy Center,Solar + storage,240.0,serial,Still active,2028.25,2028.25,0.0,N1,,True,False,NYPA only
+801,Prattsburgh Wind Farm,Land-based wind,147.0,serial,Still active,2027.6666666666667,2027.6666666666667,0.0,,Prattsburgh Wind Farm,False,True,NYSERDA only
+805,Oxbow Hill Solar,Solar,140.0,serial,Still active,2026.9166666666667,2029.4166666666667,30.0,,,False,False,Neither
+807,Hilltop Solar,Solar,20.0,serial,Withdrawn,2028.3333333333333,,,,,False,False,Neither
+811,Cider Solar,Solar,500.0,serial,Still active,2027.0,2027.0,0.0,,Cider Solar Farm,False,True,NYSERDA only
+828,Valley Solar,Solar,20.0,serial,Still active,2027.0,2027.0,0.0,,Valley Solar,False,True,NYSERDA only
+832,CS Hawthorn Solar,Solar,20.0,serial,Still active,2026.9166666666667,2027.6666666666667,9.0,,Hawthorn Solar,False,True,NYSERDA only
+833,Dolan Solar,Solar,20.0,serial,Still active,2026.9166666666667,2027.6666666666667,9.0,,Dolan Solar,False,True,NYSERDA only
+843,NY37 Solar,Solar,20.0,serial,Still active,2026.9166666666667,2028.6666666666667,21.0,B1,,True,False,NYPA only
+848,Fairway Solar,Solar,20.0,serial,Withdrawn,2028.3333333333333,,,,,False,False,Neither
+855,NY13 Solar,Solar,20.0,serial,Withdrawn,2027.4166666666667,,,,,False,False,Neither
+863,Highbanks Solar,Solar,12.5,serial,Still active,2026.0833333333333,2029.6666666666667,43.00000000000182,,Highbanks Solar,False,True,NYSERDA only
+864,NY38 Solar,Solar,120.0,serial,Still active,2026.9166666666667,2028.25,15.99999999999909,B1,,True,False,NYPA only
+865,Flat Hill Solar,Solar,20.0,serial,Still active,,2027.5833333333333,,,Flat Hill Solar,False,True,NYSERDA only
+880,Brookside Solar,Solar,100.0,serial,Still active,2027.9166666666667,2027.9166666666667,0.0,,Brookside Solar,False,True,NYSERDA only
+882,Riverside Solar,Solar,100.0,serial,Still active,2027.9166666666667,2029.9166666666667,24.0,L1,,True,False,NYPA only
+883,Garnet Energy Center,Solar,200.0,serial,Still active,2028.25,2028.25,0.0,F3,"Garnet Energy Center, LLC",True,True,NYPA + NYSERDA
+885,Grassy Knoll Solar,Solar,20.0,serial,Still active,2028.3333333333333,2028.3333333333333,0.0,,Grassy Knoll Solar,False,True,NYSERDA only
+932,Hatchery Solar,Solar,20.0,serial,Still active,2026.75,2029.0,27.0,,Hatchery Solar,False,True,NYSERDA only
+950,Hemlock Ridge Solar,Solar,200.0,serial,Still active,2028.25,2028.25,0.0,,Hemlock Ridge Solar,False,True,NYSERDA only
+953,Sugar Maple Solar,Solar,125.0,serial,Still active,2027.9166666666667,2027.9166666666667,0.0,L2,,True,False,NYPA only
+995,Alabama Solar Park LLC,Solar,130.0,serial,Still active,2028.75,2028.75,0.0,,,False,False,Neither
+1000,SunEast Flat Stone Solar LLC,Solar,20.0,serial,Still active,2026.8333333333333,2028.3333333333333,18.0,,Flat Stone Solar,False,True,NYSERDA only
+1003,Clear View Solar,Solar,20.0,serial,Still active,,2026.5833333333333,,,Clear View Solar,False,True,NYSERDA only
+1009,Yellow Barn Solar,Solar,160.0,serial,Still active,2028.9166666666667,2028.8333333333333,-1.000000000001819,,Yellow Barn Solar,False,True,NYSERDA only
+1015,"Somers Solar, LLC",Solar,20.0,serial,Still active,2026.9166666666667,2027.9166666666667,12.0,D3,Somers Solar,True,True,NYPA + NYSERDA
+1031,Mill Point Solar,Solar + storage,250.0,serial,Still active,2028.9166666666667,2028.9166666666667,0.0,C1,Mill Point Solar I,True,True,NYPA + NYSERDA
+1039,Morris Solar,Solar,20.0,serial,Withdrawn,2028.1666666666667,,,,,False,False,Neither
+1047,Millers Grove Solar,Solar,20.0,serial,Withdrawn,2026.9166666666667,,,,,False,False,Neither
+1051,Transit Solar,Solar,20.0,serial,Withdrawn,2028.3333333333333,,,,,False,False,Neither
+1079,Somerset Solar,Solar,125.0,serial,Still active,2028.4166666666667,2028.4166666666667,0.0,,Somerset Solar,False,True,NYSERDA only
+1080,Mineral Basin Solar Power,Solar,401.6,serial,Still active,2028.9166666666667,2029.9166666666667,12.0,,Mineral Basin Solar,False,True,NYSERDA only
+1089,Flat Creek Solar,Solar,200.0,serial,Withdrawn,2028.8333333333333,,,,Flat Creek Solar,False,True,NYSERDA only
+1115,Flat Creek Solar,Solar,100.0,serial,Withdrawn,2028.8333333333333,,,,Flat Creek Solar,False,True,NYSERDA only
+1130,Hoffman Falls Wind,Land-based wind,72.0,serial,Still active,2027.9166666666667,2029.25,15.99999999999909,,,False,False,Neither
+1148,Agricola Wind,Land-based wind,97.0,serial,Still active,2027.9166666666667,2029.25,15.99999999999909,,Agricola Wind,False,True,NYSERDA only
+1151,York Run Solar,Solar,90.0,serial,Still active,2028.6666666666667,2028.6666666666667,0.0,,York Run Solar,False,True,NYSERDA only
+1166,BR Benson Mines Solar,Solar,12.1,serial,Still active,2027.9166666666667,2027.9166666666667,0.0,,BR Benson Mines Solar,False,True,NYSERDA only
+1183,NY125A - Fort Covington Solar,Solar,250.0,serial,Still active,2028.5,2028.5,0.0,B4,Fort Covington Solar Farm,True,True,NYPA + NYSERDA
+1184,NY125B - Two Rivers Solar,Solar,200.0,serial,Still active,2028.6666666666667,2028.6666666666667,0.0,B5,Two Rivers Solar Farm,True,True,NYPA + NYSERDA
+1188,"North Seneca Solar Project, LLC",Solar,90.0,serial,Still active,2027.6666666666667,2027.6666666666667,0.0,,,False,False,Neither
+1329,ELP Granby Solar II,Solar + storage,20.0,serial,Still active,2028.25,2028.4166666666667,2.000000000000909,,ELP Granby Solar II,False,True,NYSERDA only
+C24-042,Hoffman Falls Wind 2,Land-based wind,29.8,cluster,Still active,2027.9166666666667,2029.25,15.99999999999909,,,False,False,Neither
+C24-052-001,Hemlock Hollow Wind,Land-based wind,95.0,cluster,Still active,2029.6666666666667,2029.6666666666667,0.0,,,False,False,Neither
+C24-079,Maple Harvest Wind,Land-based wind,162.0,cluster,Still active,2028.9166666666667,2029.9166666666667,12.0,,,False,False,Neither
+C24-108,NY125C - Little Salmon Solar,Solar,200.0,cluster,Still active,2028.9166666666667,2028.9166666666667,0.0,,,False,False,Neither
+C24-111,Fort Edward Solar Farm (NY53),Solar,100.0,cluster,Still active,2027.9166666666667,2027.9166666666667,0.0,B6,,True,False,NYPA only
+C24-125,Town Line Solar Phase II,Solar + storage,60.0,cluster,Still active,2030.3333333333333,2029.75,-6.9999999999990905,,,False,False,Neither
+C24-135,Cayuga Solar,Solar,60.0,cluster,Still active,2028.9166666666667,2028.9166666666667,0.0,,,False,False,Neither
+C24-175,Stargazer I,Solar + storage,325.0,cluster,Still active,2029.5,2030.4166666666667,11.00000000000091,,,False,False,Neither
+C24-176,Stargazer II,Solar + storage,325.0,cluster,Still active,2029.5,2030.4166666666667,11.00000000000091,,,False,False,Neither
+C24-189,North Country Wind,Land-based wind,380.0,cluster,Still active,2029.4166666666667,2029.4166666666667,0.0,,,False,False,Neither
+C24-190,North Country Wind II,Land-based wind,380.0,cluster,Still active,2029.4166666666667,2029.4166666666667,0.0,,,False,False,Neither
+C24-202,Brusselville Solar Energy Center,Solar + storage,170.0,cluster,Still active,2030.9166666666667,2030.9166666666667,0.0,,,False,False,Neither
+C24-217,Bay Breeze solar,Solar,150.0,cluster,Still active,2029.9166666666667,2029.9166666666667,0.0,L1,,True,False,NYPA only
+C24-224,Cohocton,Solar + storage,130.0,cluster,Still active,2029.75,2029.75,0.0,,,False,False,Neither
+C24-225,Goldenrod Wind,Land-based wind,39.0,cluster,Still active,2029.9166666666667,2029.9166666666667,0.0,,,False,False,Neither
+C24-229,Buttercup Wind,Land-based wind,49.9,cluster,Withdrawn,2029.9166666666667,,,,,False,False,Neither
+C24-230,Dewdrop Wind,Land-based wind,62.0,cluster,Still active,2029.9166666666667,2029.4166666666667,-6.0,,,False,False,Neither
+C24-293,Oswego Clean Energy,Solar,24.9,cluster,Still active,2026.9166666666667,2029.75,33.99999999999909,,,False,False,Neither
+C24-300,Kimberlite Solar,Solar,175.0,cluster,Still active,2029.1666666666667,2029.1666666666667,0.0,,,False,False,Neither
+C24-301,Moonlight Flats Solar,Solar,250.0,cluster,Still active,2029.1666666666667,2029.1666666666667,0.0,,,False,False,Neither
+C24-321,Jericho Solar,Solar,100.0,cluster,Withdrawn,2029.75,,,,,False,False,Neither
+C24-336,Mill Point Solar II,Solar + storage,100.0,cluster,Still active,2028.9166666666667,2029.5833333333333,7.999999999998181,C1,,True,False,NYPA only
+C24-362,Amsterdam Solar,Solar,150.0,cluster,Still active,2028.5,2029.9166666666667,17.00000000000091,,,False,False,Neither
+C24-363,Town Line Solar CSR Phase I,Solar + storage,240.0,cluster,Still active,2030.3333333333333,2029.75,-6.9999999999990905,,,False,False,Neither
+C24-366,Azalea Wind 1,Land-based wind,50.0,cluster,Still active,2029.9166666666667,2029.9166666666667,0.0,,,False,False,Neither
+C24-370,Azalea Wind 2,Land-based wind,50.0,cluster,Still active,2029.9166666666667,2029.9166666666667,0.0,,,False,False,Neither
