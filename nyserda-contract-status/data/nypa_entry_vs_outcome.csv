@@ -1,0 +1,41 @@
+code,first_plan,plans,queue,status_before,stage_before,status_oct26,stage_oct26,nyserda_contracts_nov25
+AA1,dec26,dec26,1003,Active,11.0,Active,11.0,"Clear View Solar (RESRFP20-1, Cancelled); Clear View Solar (RESRFP22-1, Under Development)"
+AA2,dec26,dec26,1329,Active,11.0,Active,11.0,"ELP Granby Solar II (RESRFP23-1, Under Development)"
+AA4,dec26,dec26,932,Active,11.0,Active,11.0,"Hatchery Solar (RESRFP20-1, Cancelled); Hatchery Solar (RESRFP22-1, Under Development)"
+AA5,dec26,dec26,863,Active,10.0,Active,10.0,"Highbanks Solar (RESRFP20-1, Cancelled); Highbanks Solar (RESRFP24-1, Under Development)"
+AD1,dec26,dec26,"1151, C24-206",Active,11.0,Active,11.0,"York Run Solar (RESRFP21-1, Cancelled); York Run Solar (RESRFP24-1, Under Development)"
+AD2,dec26,dec26,"1009, C24-201",Active,11.0,Active,11.0,"Yellow Barn Solar (RESRFP21-1, Cancelled); Yellow Barn Solar (RESRFP24-1, Under Development)"
+AE1,dec26,dec26,805,Active,10.0,Active,10.0,
+B1,oct24,"oct24,jul25,dec25","843, 864",Active,11.0,Active,11.0,"Greens Corners Solar (RESRFP19-1, Cancelled); Sandy Creek Solar (RESRFP19-1, Cancelled)"
+B2,oct24,"oct24,jul25",545,Active,11.0,Withdrawn,,"Sky High Solar (RESRFP17-1, Cancelled)"
+B3,oct24,"oct24,jul25",855,Active,11.0,Withdrawn,,"Bald Mountain Solar (RESRFP19-1, Cancelled)"
+B4,oct24,"oct24,jul25,dec25,dec26","1183, C24-110",Active,9.0,Active,11.0,"Fort Covington Solar Farm (RESRFP21-1, Cancelled); Fort Covington Solar Farm (RESRFP24-1, Under Development)"
+B5,oct24,"oct24,jul25,dec25,dec26","1184, C24-107",Active,9.0,Active,11.0,"Two Rivers Solar Farm (RESRFP24-1, Under Development)"
+B6,jul25,"jul25,dec25,dec26","1042, C24-111, C26-0026",Active,4.0,Active,7.0,"Fort Edward Solar Farm (RESRFP21-1, Cancelled)"
+C1,oct24,"oct24,jul25,dec25,dec26","1031, C24-336",Active,9.0,Active,10.0,"Mill Point Solar (RESRFP20-1, Cancelled); Mill Point Solar I (RESRFP24-1, Under Development)"
+C2,oct24,"oct24,jul25,dec25,dec26",783,Active,10.0,Active,11.0,"South Ripley Solar (RESRFP24-1, Under Development); South Ripley Solar and Storage (RESRFP19-1, Cancelled)"
+D3,oct24,"oct24,jul25,dec25,dec26",1015,Active,10.0,Active,11.0,"Somers Solar (RESRFP20-1, Cancelled); Somers Solar (RESRFP24-1, Under Development)"
+E3,oct24,"oct24,jul25,dec25,dec26",710,Active,10.0,Active,11.0,"Horseshoe Solar (RESRFP18-1, Cancelled); Horseshoe Solar Energy Center (RESRFP24-1, Under Development)"
+E8,jul25,"jul25,dec25","497, 521",Active,10.0,Withdrawn,,
+E9,jul25,"jul25,dec25,dec26",519,Active,11.0,Active,11.0,"Canisteo Wind Energy Center (RESRFP23-1, Under Development)"
+F1,oct24,"oct24,jul25,dec25,dec26",617,Active,11.0,Active,11.0,"Watkins Glen Solar Energy Center (RESRFP18-1, Cancelled)"
+F2,oct24,"oct24,jul25,dec25,dec26",620,Active,11.0,Active,11.0,"North Side Energy Center (RESRFP19-1, Cancelled)"
+F3,oct24,"oct24,jul25,dec25,dec26",883,Active,10.0,Active,11.0,"Garnet Energy Center Storage 1 (RESRFP19-1, Cancelled); Garnet Energy Center, LLC (RESRFP23-1, Under Development)"
+F4,oct24,"oct24,jul25,dec25,dec26",720,Active,11.0,Active,11.0,"Trelina Solar Energy Center (RESRFP18-1, Cancelled); Trelina Solar Energy Center, LLC (RESRFP23-1, Under Development)"
+G1,oct24,"oct24,jul25,dec25,dec26",C24-279,not listed,,Withdrawn,,
+G2,oct24,"oct24,jul25,dec25",C24-313,not listed,,Withdrawn,,
+G3,oct24,"oct24,jul25,dec25",C24-278,not listed,,Withdrawn,,
+G4,oct24,"oct24,jul25,dec25,dec26",C24-244,not listed,,Withdrawn,,
+L1,jul25,"jul25,dec25,dec26","882, C24-217, C26-0030",Active,10.0,Active,10.0,"Riverside Solar (RESRFP22-1, Cancelled)"
+L2,jul25,"jul25,dec25,dec26",953,Active,10.0,Active,10.0,
+M1,jul25,"jul25,dec25,dec26",495,Active,11.0,Withdrawn,,"Mohawk Solar (RESRFP18-1, Cancelled)"
+M2,jul25,"jul25,dec25,dec26","560, C24-297",Active,4.0,Withdrawn,,
+N1,jul25,"jul25,dec25,dec26","800, C24-040",Active,10.0,Active,10.0,"Rich Road Solar Energy Center (RESRFP21-1, Cancelled)"
+N2,jul25,"jul25,dec25",859,Withdrawn,,Withdrawn,,"Ridge View Solar Energy Center (RESRFP21-1, Cancelled)"
+N3,jul25,"jul25,dec25,dec26",C24-043,Active,4.0,Withdrawn,,
+O1,jul25,"jul25,dec25",644,Active,11.0,Active,11.0,"Shepherd's Run Solar (RESRFP17-1, Cancelled); Shepherd's Run Solar Project (RESRFP24-1, Under Development)"
+O2,jul25,"jul25,dec25,dec26","569, 597",Withdrawn,,Withdrawn,,
+Q1,jul25,"jul25,dec25,dec26",572,Active,11.0,Active,11.0,
+Q2,jul25,"jul25,dec25,dec26",573,Active,11.0,Active,11.0,
+R2,jul25,jul25,1150,Withdrawn,,Withdrawn,,"Moss Ridge Solar (RESRFP21-1, Cancelled)"
+R3,jul25,"jul25,dec25","1077, C24-118",Active,4.0,Withdrawn,,"Rutland Center Solar 1 (RESRFP20-1, Cancelled)"

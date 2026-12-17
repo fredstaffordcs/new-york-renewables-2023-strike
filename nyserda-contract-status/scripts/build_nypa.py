@@ -58,9 +58,19 @@ for code, k in REVIVED.items():
 nypa = pd.DataFrame([dict(code=c, name=ros.loc[c, "Location (dashboard / plan)"], mw=ros.loc[c, "mw"],
                           kind="revived" if c in REVIVED else "new",
                           confidence=ros.loc[c, "Match confidence"]) for c in list(REVIVED) + NEW])
+# 4) utility-scale wind & solar that NYPA listed in an earlier plan and has since dropped
+drop = pd.read_excel(D + "nypa_roster.xlsx", sheet_name="Dropped by NYPA", header=11)
+drop.columns = [str(c).strip() for c in drop.columns]
+drop = drop[drop["Code"].notna() & (drop["Category"] == "Wind/solar (utility-scale)")]
+assert len(drop) == 18 and abs(drop["MW (as last listed)"].sum() - 2376) < 0.01, (len(drop), drop["MW (as last listed)"].sum())
+dropped = drop.rename(columns={"Dropped in": "round", "Code": "code", "MW (as last listed)": "mw",
+                               "After NYPA's drop": "after"})[["round", "code", "mw", "after"]]
+
 if __name__ == "__main__":
     print(rows[rows.nypa_partner].groupby("year").mw.sum().round(1).to_dict(),
           "total partnered", round(rows[rows.nypa_partner].mw.sum(), 1))
     print(nypa.groupby("kind").mw.sum().to_dict(), "total", nypa.mw.sum())
     print(ros.loc[list(PARTNERED)+list(REVIVED), "Match confidence"].value_counts().to_dict())
     rows.to_pickle(O + "rows_nypa.pkl"); nypa.to_pickle(O + "nypa_only.pkl")
+    dropped.to_pickle(O + "nypa_dropped.pkl")
+    print("dropped wind/solar", dropped.mw.sum(), dropped.groupby("round").mw.sum().to_dict())

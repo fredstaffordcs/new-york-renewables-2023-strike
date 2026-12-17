@@ -1,0 +1,53 @@
+q,project,mw,nypa_code,nypa_first,cancel_by_jan24,stage_sep24,stage_oct26,alive_oct26,won_rfp24,won_rfp25,group,won_new_contract
+276,Homer Solar Energy Center,90.0,,,yes,11.0,11.0,True,True,False,Never NYPA,True
+495,Mohawk Solar,90.5,M1,jul25,yes,11.0,,False,False,False,NYPA 2025,False
+545,Sky High Solar,20.0,B2,oct24,yes,11.0,,False,False,False,NYPA Oct-2024,False
+617,Watkins Glen Solar Energy Center,50.0,F1,oct24,yes,11.0,11.0,True,False,False,NYPA Oct-2024,False
+620,North Side Energy Center,180.0,F2,oct24,no (live Jan-2024),11.0,11.0,True,False,False,NYPA Oct-2024,False
+637,Flint Mine Solar,100.0,,,no (live Jan-2024),11.0,11.0,True,False,True,Never NYPA,True
+644,Shepherd's Run Solar,60.0,O1,jul25,yes,11.0,11.0,True,True,False,NYPA 2025,True
+670,SED Skyline Solar,20.0,,,yes,11.0,11.0,True,True,False,Never NYPA,True
+706,High Bridge Wind and Battery,100.8,,,yes,11.0,,False,True,False,Never NYPA,True
+710,Horseshoe Solar,180.0,E3,oct24,yes,10.0,11.0,True,True,False,NYPA Oct-2024,True
+716,Moraine Solar Energy Center,93.5,,,yes,9.0,11.0,True,True,False,Never NYPA,True
+734,ELP Ticonderoga Solar,20.0,,,no (live Jan-2024),11.0,11.0,True,True,False,Never NYPA,True
+774,Tracy Solar Energy Center,119.0,,,yes,9.0,11.0,True,True,False,Never NYPA,True
+783,South Ripley Solar and Storage,270.0,C2,oct24,yes,10.0,11.0,True,True,False,NYPA Oct-2024,True
+800,Rich Road Solar Energy Center,240.0,N1,jul25,yes,9.0,10.0,True,False,True,NYPA 2025,True
+801,Prattsburgh Wind Farm,147.0,,,yes,10.0,11.0,True,True,False,Never NYPA,True
+807,SunEast Hilltop Solar,20.0,,,yes,11.0,,False,False,False,Never NYPA,False
+832,Hawthorn Solar,20.0,,,yes,11.0,11.0,True,True,False,Never NYPA,True
+833,Dolan Solar,20.0,,,yes,11.0,11.0,True,True,False,Never NYPA,True
+843,Sandy Creek Solar,20.0,B1,oct24,yes,10.0,11.0,True,False,False,NYPA Oct-2024,False
+848,SunEast Fairway Solar,20.0,,,yes,11.0,,False,False,False,Never NYPA,False
+855,Bald Mountain Solar,20.0,B3,oct24,yes,11.0,,False,False,False,NYPA Oct-2024,False
+859,Ridge View Solar Energy Center,350.0,N2,jul25,yes,9.0,,False,False,False,NYPA 2025,False
+863,Highbanks Solar,20.0,AA5,dec26,yes,10.0,10.0,True,True,False,NYPA Dec-2026,True
+864,Greens Corners Solar,120.0,B1,oct24,yes,11.0,11.0,True,False,True,NYPA Oct-2024,True
+869,SunEast Tabletop Solar,80.0,,,yes,9.0,,False,False,False,Never NYPA,False
+913,Manchester Solar,20.0,,,yes,9.0,,False,False,False,Never NYPA,False
+935,SunEast Augustus Solar,20.0,,,yes,9.0,,False,False,False,Never NYPA,False
+995,Alabama Solar Park,130.0,,,yes,9.0,10.0,True,False,False,Never NYPA,False
+1009,Yellow Barn Solar,160.0,AD2,dec26,unknown,9.0,11.0,True,True,False,NYPA Dec-2026,True
+1015,Somers Solar,20.0,D3,oct24,unknown,10.0,11.0,True,True,False,NYPA Oct-2024,True
+1031,Mill Point Solar,250.0,C1,oct24,unknown,9.0,10.0,True,True,False,NYPA Oct-2024,True
+1038,ELP Rotterdam Solar,20.0,,,unknown,,,False,False,False,Never NYPA,False
+1042,Fort Edward Solar Farm,100.0,B6,jul25,unknown,9.0,7.0,True,False,False,NYPA 2025,False
+1051,SunEast Transit Solar,20.0,,,unknown,10.0,,False,False,False,Never NYPA,False
+1077,Rutland Center Solar 1,110.0,R3,jul25,unknown,,,False,False,False,NYPA 2025,False
+1088,Harvest Hills Solar (Formerly Milliken Solar),200.0,,,unknown,9.0,,False,False,False,Never NYPA,False
+1089,SunEast Flat Creek Solar,200.0,,,unknown,9.0,,False,True,False,Never NYPA,True
+1096,Alfred Oaks Solar,100.0,,,unknown,9.0,,False,False,False,Never NYPA,False
+1098,SunEast Kingbird Solar,20.0,,,unknown,9.0,,False,False,False,Never NYPA,False
+1115,SunEast Flat Creek Solar II,100.0,,,unknown,9.0,,False,False,False,Never NYPA,False
+1150,Moss Ridge Solar,60.0,R2,jul25,unknown,9.0,,False,False,False,NYPA 2025,False
+1151,York Run Solar,90.0,AD1,dec26,unknown,9.0,11.0,True,True,False,NYPA Dec-2026,True
+1171,ELP Stuyvesant Solar,20.0,,,unknown,9.0,,False,False,False,Never NYPA,False
+1178,Newport Solar Farm,130.0,,,unknown,9.0,,False,False,False,Never NYPA,False
+1182,Foothills Solar Farm,40.0,,,unknown,9.0,,False,False,False,Never NYPA,False
+1183,Fort Covington Solar Farm,250.0,B4,oct24,unknown,9.0,11.0,True,True,False,NYPA Oct-2024,True
+1198,Stern Solar,20.0,,,unknown,5.0,,False,False,False,Never NYPA,False
+1212,Roosevelt Solar,19.9,,,unknown,10.0,,False,False,False,Never NYPA,False
+1227,Scotch Ridge Solar,20.0,,,unknown,9.0,,False,False,False,Never NYPA,False
+1231,Mill Point Solar 2,100.0,,,unknown,,7.0,True,False,False,Never NYPA,False
+1238,Harvest Hills Solar 2,100.0,,,unknown,,,False,False,False,Never NYPA,False

@@ -1,0 +1,192 @@
+q,name,tech,mw,sheet,status,cod0,cod1,slip_mo
+276,Homer Solar Energy Center,Solar,90.0,serial,Still active,2026.25,2028.4166666666667,26.00000000000091
+495,Mohawk Solar,Solar,90.5,serial,Withdrawn,2027.8333333333333,,
+519,Canisteo Wind,Land-based wind,290.7,serial,Still active,2027.9166666666667,2028.3333333333333,4.999999999998181
+521,Bull Run II Wind,Land-based wind,449.0,serial,Withdrawn,2028.3333333333333,,
+522,NYC Energy,Storage,79.9,serial,Still active,2027.4166666666667,2027.4166666666667,0.0
+535,Riverhead Solar 2,Solar,36.0,serial,Still active,2027.0,2028.0,12.0
+545,Sky High Solar,Solar,20.0,serial,Withdrawn,2026.9166666666667,,
+564,Rock District Solar,Solar,20.0,serial,Still active,2027.0833333333333,2027.0833333333333,0.0
+571,Heritage Wind,Land-based wind,126.0,serial,Still active,2026.6666666666667,2027.75,12.99999999999909
+572,Greene County 1,Solar,20.0,serial,Still active,2027.4166666666667,2028.6666666666667,15.0
+573,Greene County 2,Solar,10.0,serial,Still active,2027.4166666666667,2027.4166666666667,0.0
+575,Little Pond Solar,Solar,20.0,serial,Still active,2027.6666666666667,2027.6666666666667,0.0
+581,Hills Solar,Solar,20.0,serial,Still active,2026.9166666666667,2028.25,15.99999999999909
+584,Dog Corners Solar,Solar,20.0,serial,Still active,2026.25,2027.0,9.0
+586,Watkins Rd Solar,Solar,20.0,serial,Still active,2027.0833333333333,2027.0833333333333,0.0
+590,Scipio Solar,Solar,18.0,serial,Still active,2026.9166666666667,2027.6666666666667,9.0
+591,Highview Solar,Solar,20.0,serial,Withdrawn,2026.8333333333333,,
+592,Niagara Solar,Solar,20.0,serial,Withdrawn,2026.9166666666667,,
+596,Alle Catt II Wind,Land-based wind,339.1,serial,Still active,2026.9166666666667,2026.9166666666667,0.0
+617,Watkins Glen Solar,Solar,50.0,serial,Still active,2028.25,2028.25,0.0
+620,Gateway Solar Energy Center,Solar,180.0,serial,Still active,2028.25,2028.25,0.0
+637,Flint Mine Solar,Solar,100.0,serial,Still active,2026.3333333333333,2028.25,23.00000000000091
+644,Columbia County 1,Solar,60.0,serial,Still active,2027.0833333333333,2027.0833333333333,0.0
+670,SunEast Skyline Solar LLC,Solar,20.0,serial,Still active,2028.25,2028.25,0.0
+683,KCE NY 2,Storage,200.0,serial,Still active,2027.4166666666667,2027.4166666666667,0.0
+704,Bear Ridge Solar,Solar,100.0,serial,Still active,2027.25,2028.25,12.0
+706,High Bridge Wind,Land-based wind,100.8,serial,Withdrawn,2026.8333333333333,,
+710,Horseshoe Solar,Solar,180.0,serial,Still active,2028.3333333333333,2028.3333333333333,0.0
+716,Moraine Solar Energy Center,Solar,93.5,serial,Still active,2028.6666666666667,2028.6666666666667,0.0
+720,Trelina Solar Energy Center,Solar,79.8,serial,Still active,2028.25,2028.25,0.0
+721,Excelsior Energy Center,Solar,280.0,serial,In service,2026.8333333333333,,
+734,Ticonderoga Solar,Solar,20.0,serial,Still active,2026.9166666666667,2026.9166666666667,0.0
+737,Empire Wind 1,Offshore wind,816.0,serial,Still active,2027.5,2027.6666666666667,2.0000000000009095
+744,Magruder BESS,Storage,20.0,serial,Withdrawn,2028.25,,
+766,Sunrise Wind,Offshore wind,880.0,serial,Still active,2027.5,2027.75,3.0
+774,Tracy Solar Energy Center,Solar,119.0,serial,Still active,2028.8333333333333,2028.9166666666667,1.000000000001819
+777,White Creek Solar,Solar,135.0,serial,Still active,2028.4166666666667,2028.4166666666667,0.0
+783,South Ripley Solar and BESS,Solar + storage,270.0,serial,Still active,2027.9166666666667,2027.9166666666667,0.0
+787,"Levy Grid, LLC",Storage,150.0,serial,Withdrawn,2027.0,,
+800,Rich Road Solar Energy Center,Solar + storage,240.0,serial,Still active,2028.25,2028.25,0.0
+801,Prattsburgh Wind Farm,Land-based wind,147.0,serial,Still active,2027.6666666666667,2027.6666666666667,0.0
+804,KCE NY 10,Storage,20.0,serial,Still active,2026.75,2026.75,0.0
+805,Oxbow Hill Solar,Solar,140.0,serial,Still active,2026.9166666666667,2029.4166666666667,30.0
+807,Hilltop Solar,Solar,20.0,serial,Withdrawn,2028.3333333333333,,
+811,Cider Solar,Solar,500.0,serial,Still active,2027.0,2027.0,0.0
+815,Bayonne Energy Center III,Storage,49.8,serial,Still active,2028.1666666666667,2027.5,-8.00000000000091
+827,Arthur Kill Energy Storage 1,Storage,15.0,serial,Still active,,2026.9166666666667,
+828,Valley Solar,Solar,20.0,serial,Still active,2027.0,2027.0,0.0
+832,CS Hawthorn Solar,Solar,20.0,serial,Still active,2026.9166666666667,2027.6666666666667,9.0
+833,Dolan Solar,Solar,20.0,serial,Still active,2026.9166666666667,2027.6666666666667,9.0
+834,Luyster Creek Energy Storage 2,Storage,79.0,serial,Still active,2027.0,2028.25,15.0
+835,Luyster Creek Energy Storage 1,Storage,56.3,serial,Still active,2027.0,2028.25,15.0
+843,NY37 Solar,Solar,20.0,serial,Still active,2026.9166666666667,2028.6666666666667,21.0
+848,Fairway Solar,Solar,20.0,serial,Withdrawn,2028.3333333333333,,
+855,NY13 Solar,Solar,20.0,serial,Withdrawn,2027.4166666666667,,
+863,Highbanks Solar,Solar,12.5,serial,Still active,2026.0833333333333,2029.6666666666667,43.00000000000182
+864,NY38 Solar,Solar,120.0,serial,Still active,2026.9166666666667,2028.25,15.99999999999909
+865,Flat Hill Solar,Solar,20.0,serial,Still active,,2027.5833333333333,
+880,Brookside Solar,Solar,100.0,serial,Still active,2027.9166666666667,2027.9166666666667,0.0
+882,Riverside Solar,Solar,100.0,serial,Still active,2027.9166666666667,2029.9166666666667,24.0
+883,Garnet Energy Center,Solar,200.0,serial,Still active,2028.25,2028.25,0.0
+885,Grassy Knoll Solar,Solar,20.0,serial,Still active,2028.3333333333333,2028.3333333333333,0.0
+907,Harlem River Yard,Storage,79.9,serial,Still active,2028.0,2028.0,0.0
+930,Luyster Creek Energy Storage 3,Storage,15.0,serial,Withdrawn,2027.1666666666667,,
+931,Astoria Energy Storage,Storage,100.0,serial,Still active,2026.75,2027.1666666666667,5.0000000000009095
+932,Hatchery Solar,Solar,20.0,serial,Still active,2026.75,2029.0,27.0
+950,Hemlock Ridge Solar,Solar,200.0,serial,Still active,2028.25,2028.25,0.0
+953,Sugar Maple Solar,Solar,125.0,serial,Still active,2027.9166666666667,2027.9166666666667,0.0
+956,Holtsville 138kV Energy Storage,Storage,110.0,serial,Still active,2026.6666666666667,2028.3333333333333,19.99999999999818
+967,KCE NY 5,Storage,94.0,serial,Still active,2027.9166666666667,2030.0,24.99999999999909
+971,East Setauket Energy Storage,Storage,125.0,serial,Still active,2027.25,2027.25,0.0
+987,Sunrise Wind II,Offshore wind,44.0,serial,Still active,2027.5,2027.75,3.0
+995,Alabama Solar Park LLC,Solar,130.0,serial,Still active,2028.75,2028.75,0.0
+1000,SunEast Flat Stone Solar LLC,Solar,20.0,serial,Still active,2026.8333333333333,2028.3333333333333,18.0
+1003,Clear View Solar,Solar,20.0,serial,Still active,,2026.5833333333333,
+1007,NYC Energy LLC - Phase 2,Storage,220.1,serial,Still active,2027.4166666666667,2027.4166666666667,0.0
+1009,Yellow Barn Solar,Solar,160.0,serial,Still active,2028.9166666666667,2028.8333333333333,-1.000000000001819
+1015,"Somers Solar, LLC",Solar,20.0,serial,Still active,2026.9166666666667,2027.9166666666667,12.0
+1031,Mill Point Solar,Solar + storage,250.0,serial,Still active,2028.9166666666667,2028.9166666666667,0.0
+1039,Morris Solar,Solar,20.0,serial,Withdrawn,2028.1666666666667,,
+1047,Millers Grove Solar,Solar,20.0,serial,Withdrawn,2026.9166666666667,,
+1051,Transit Solar,Solar,20.0,serial,Withdrawn,2028.3333333333333,,
+1079,Somerset Solar,Solar,125.0,serial,Still active,2028.4166666666667,2028.4166666666667,0.0
+1080,Mineral Basin Solar Power,Solar,401.6,serial,Still active,2028.9166666666667,2029.9166666666667,12.0
+1089,Flat Creek Solar,Solar,200.0,serial,Withdrawn,2028.8333333333333,,
+1113,CLIES 20 MW,Storage,20.0,serial,Still active,2027.9166666666667,2027.9166666666667,0.0
+1115,Flat Creek Solar,Solar,100.0,serial,Withdrawn,2028.8333333333333,,
+1117,CLIES 70MW,Storage,70.0,serial,Still active,2027.9166666666667,2027.9166666666667,0.0
+1122,East Fishkill,Storage,205.0,serial,Still active,2029.9166666666667,2029.9166666666667,0.0
+1123,KCE NY 29,Storage,79.0,serial,Still active,2027.9166666666667,2028.5833333333333,7.999999999998181
+1130,Hoffman Falls Wind,Land-based wind,72.0,serial,Still active,2027.9166666666667,2029.25,15.99999999999909
+1148,Agricola Wind,Land-based wind,97.0,serial,Still active,2027.9166666666667,2029.25,15.99999999999909
+1151,York Run Solar,Solar,90.0,serial,Still active,2028.6666666666667,2028.6666666666667,0.0
+1166,BR Benson Mines Solar,Solar,12.1,serial,Still active,2027.9166666666667,2027.9166666666667,0.0
+1183,NY125A - Fort Covington Solar,Solar,250.0,serial,Still active,2028.5,2028.5,0.0
+1184,NY125B - Two Rivers Solar,Solar,200.0,serial,Still active,2028.6666666666667,2028.6666666666667,0.0
+1188,"North Seneca Solar Project, LLC",Solar,90.0,serial,Still active,2027.6666666666667,2027.6666666666667,0.0
+1237,Sugar Maple Energy Storage,Storage,20.0,serial,Still active,2026.9166666666667,2028.9166666666667,24.0
+1254,Barrett Hempstead Battery Storage,Storage,40.0,serial,Withdrawn,2026.1666666666667,,
+1255,Holtsville Brookhaven Battery Storage,Storage,79.9,serial,Still active,2026.1666666666667,2027.75,18.99999999999909
+1257,Edwards Calverton Battery Storage,Storage,60.0,serial,Still active,2026.1666666666667,2027.8333333333333,19.99999999999818
+1329,ELP Granby Solar II,Solar + storage,20.0,serial,Still active,2028.25,2028.4166666666667,2.0000000000009095
+C24-003,Vineyard Mid-Atlantic West,Offshore wind,1321.0,cluster,Still active,2032.1666666666667,2031.5833333333333,-7.000000000001819
+C24-004,Palladium Storage,Storage,140.0,cluster,Still active,2028.5833333333333,2029.4166666666667,10.000000000001819
+C24-005,Blue Spruce Storage,Storage,300.0,cluster,Still active,2028.5833333333333,2028.5833333333333,0.0
+C24-008,KCE NY 30,Storage,50.0,cluster,Still active,2028.75,2028.75,0.0
+C24-010,KCE NY 21,Storage,60.0,cluster,Still active,2029.9166666666667,2029.9166666666667,0.0
+C24-013,Battery Park Storage,Storage,190.0,cluster,Still active,2028.5833333333333,2028.5833333333333,0.0
+C24-021,Bluepoint Wind 1,Offshore wind,1310.0,cluster,Withdrawn,2033.9166666666667,,
+C24-032,Oakdale Battery Storage LLC,Storage,150.0,cluster,Still active,2030.5833333333333,2030.8333333333333,3.0
+C24-033,KCE NY 31,Storage,50.0,cluster,Still active,2027.9166666666667,2027.9166666666667,0.0
+C24-042,Hoffman Falls Wind 2,Land-based wind,29.8,cluster,Still active,2027.9166666666667,2029.25,15.99999999999909
+C24-047,"Lincoln Park DG, LLC",Storage,150.0,cluster,Still active,2030.9166666666667,2030.8333333333333,-1.000000000001819
+C24-048,BPP NY Lansing BESS I,Storage,200.0,cluster,Still active,2028.5,2028.5,0.0
+C24-052-001,Hemlock Hollow Wind,Land-based wind,95.0,cluster,Still active,2029.6666666666667,2029.6666666666667,0.0
+C24-060,Gemma Energy Storage,Storage,200.0,cluster,Still active,2027.9166666666667,2027.9166666666667,0.0
+C24-061,Daphne Energy Storage,Storage,75.0,cluster,Still active,2027.9166666666667,2027.9166666666667,0.0
+C24-062,Highbush Energy Storage,Storage,200.0,cluster,Still active,2027.9166666666667,2030.5833333333333,31.99999999999818
+C24-064,Fraser Energy Storage,Storage,135.0,cluster,Still active,2029.8333333333333,2029.8333333333333,0.0
+C24-066,Coral Energy Storage,Storage,100.0,cluster,Still active,2027.9166666666667,2027.9166666666667,0.0
+C24-072,Eastwater Energy Storage,Storage,100.0,cluster,Still active,2027.4166666666667,2030.5,36.99999999999909
+C24-074,Lighthouse Energy Storage,Storage,250.0,cluster,Still active,2027.4166666666667,2030.5,36.99999999999909
+C24-079,Maple Harvest Wind,Land-based wind,162.0,cluster,Still active,2028.9166666666667,2029.9166666666667,12.0
+C24-081,Port Morris Energy Storage,Storage,130.0,cluster,Still active,2028.9166666666667,2028.9166666666667,0.0
+C24-085,Arch 4,Storage,150.0,cluster,Still active,2028.9166666666667,2028.9166666666667,0.0
+C24-088,Arch 3,Storage,100.0,cluster,Still active,2028.9166666666667,2028.9166666666667,0.0
+C24-093,Alcazar 1,Storage,100.0,cluster,Still active,2028.9166666666667,2028.9166666666667,0.0
+C24-094,Alcazar 2,Storage,150.0,cluster,Still active,2028.9166666666667,2028.9166666666667,0.0
+C24-097,Basecamp BESS,Storage,170.0,cluster,Still active,2029.0833333333333,2029.0833333333333,0.0
+C24-098,Farmhouse BESS,Storage,150.0,cluster,Still active,2029.4166666666667,2029.6666666666667,3.0
+C24-104,Horseblock Energy Storage,Storage,100.0,cluster,Still active,2028.4166666666667,2028.4166666666667,0.0
+C24-108,NY125C - Little Salmon Solar,Solar,200.0,cluster,Still active,2028.9166666666667,2028.9166666666667,0.0
+C24-111,Fort Edward Solar Farm (NY53),Solar,100.0,cluster,Still active,2027.9166666666667,2027.9166666666667,0.0
+C24-125,Town Line Solar Phase II,Solar + storage,60.0,cluster,Still active,2030.3333333333333,2029.75,-6.9999999999990905
+C24-129,Buffalo Road Energy Storage,Storage,100.0,cluster,Still active,2028.9166666666667,2031.1666666666667,27.0
+C24-130,Elevate Bethlehem,Storage,120.0,cluster,Still active,2028.4166666666667,2029.4166666666667,12.0
+C24-131,Elevate Arthur Kill II,Storage,180.0,cluster,Still active,2028.4166666666667,2030.4166666666667,24.0
+C24-135,Cayuga Solar,Solar,60.0,cluster,Still active,2028.9166666666667,2028.9166666666667,0.0
+C24-138,Marathon BESS,Storage,135.0,cluster,Still active,2028.0833333333333,2029.4166666666667,16.00000000000182
+C24-139,Valcour Storage,Storage,150.0,cluster,Still active,2028.9166666666667,2028.9166666666667,0.0
+C24-148,Willard Storage,Storage,300.0,cluster,Still active,2028.9166666666667,2030.6666666666667,21.0
+C24-154,Sandlot IFB,Storage,50.0,cluster,Still active,2028.0833333333333,2029.3333333333333,15.0
+C24-162,Ramadi Utility Storage,Storage,140.0,cluster,Still active,2028.25,2028.25,0.0
+C24-163,Porter Energy Storage,Storage,50.0,cluster,Withdrawn,2028.9166666666667,,
+C24-165,KCE NY 38,Storage,250.0,cluster,Still active,2029.9166666666667,2029.9166666666667,0.0
+C24-167,KCE NY 37,Storage,150.0,cluster,Still active,2029.9166666666667,2029.9166666666667,0.0
+C24-173,KCE NY 34,Storage,100.0,cluster,Still active,2029.9166666666667,2029.9166666666667,0.0
+C24-175,Stargazer I,Solar + storage,325.0,cluster,Still active,2029.5,2030.4166666666667,11.00000000000091
+C24-176,Stargazer II,Solar + storage,325.0,cluster,Still active,2029.5,2030.4166666666667,11.00000000000091
+C24-178,Gowanus Energy Storage,Storage,150.0,cluster,Still active,2028.4166666666667,2030.6666666666667,27.0
+C24-182,Southern Tier Energy Center,Storage,200.0,cluster,Still active,2029.9166666666667,2029.9166666666667,0.0
+C24-183,East Setauket Storage II,Storage,248.0,cluster,Still active,2029.9166666666667,2030.6666666666667,9.0
+C24-189,North Country Wind,Land-based wind,380.0,cluster,Still active,2029.4166666666667,2029.4166666666667,0.0
+C24-190,North Country Wind II,Land-based wind,380.0,cluster,Still active,2029.4166666666667,2029.4166666666667,0.0
+C24-202,Brusselville Solar Energy Center,Solar + storage,170.0,cluster,Still active,2030.9166666666667,2030.9166666666667,0.0
+C24-205,Wheelhouse Energy Storage,Storage,200.0,cluster,Still active,2030.9166666666667,2030.9166666666667,0.0
+C24-207,Trelina Energy Storage,Storage,120.0,cluster,Still active,2030.9166666666667,2030.9166666666667,0.0
+C24-217,Bay Breeze solar,Solar,150.0,cluster,Still active,2029.9166666666667,2029.9166666666667,0.0
+C24-224,Cohocton,Solar + storage,130.0,cluster,Still active,2029.75,2029.75,0.0
+C24-225,Goldenrod Wind,Land-based wind,39.0,cluster,Still active,2029.9166666666667,2029.9166666666667,0.0
+C24-229,Buttercup Wind,Land-based wind,49.9,cluster,Withdrawn,2029.9166666666667,,
+C24-230,Dewdrop Wind,Land-based wind,62.0,cluster,Still active,2029.9166666666667,2029.4166666666667,-6.0
+C24-233,Shallow Seam BESS,Storage,400.0,cluster,Still active,2029.1666666666667,2029.1666666666667,0.0
+C24-238,Zenobe Burns LLC,Storage,100.0,cluster,Still active,2028.5,2029.25,9.0
+C24-253,Troy Heights Energy Storage,Storage,40.0,cluster,Still active,2028.9166666666667,2028.9166666666667,0.0
+C24-270,Bassett Energy Storage,Storage,79.9,cluster,Withdrawn,2028.5,,
+C24-281,Brentwood Energy Storage,Storage,49.1,cluster,Still active,2028.5833333333333,2028.5833333333333,0.0
+C24-283,Resilient NY Energy Storage,Storage,349.0,cluster,Still active,2028.9166666666667,2028.9166666666667,0.0
+C24-284,South Bronx Energy Storage,Storage,100.0,cluster,Still active,2030.9166666666667,2030.9166666666667,0.0
+C24-293,Oswego Clean Energy,Solar,24.9,cluster,Still active,2026.9166666666667,2029.75,33.99999999999909
+C24-300,Kimberlite Solar,Solar,175.0,cluster,Still active,2029.1666666666667,2029.1666666666667,0.0
+C24-301,Moonlight Flats Solar,Solar,250.0,cluster,Still active,2029.1666666666667,2029.1666666666667,0.0
+C24-304-004,NY Chateaugay 0 Willis Rd Storage,Storage,150.0,cluster,Still active,2028.25,2028.25,0.0
+C24-317,Leo Energy Storage,Storage,75.0,cluster,Withdrawn,2028.9166666666667,,
+C24-318,Sherburne Storage,Storage,40.0,cluster,Still active,2028.9166666666667,2028.9166666666667,0.0
+C24-321,Jericho Solar,Solar,100.0,cluster,Withdrawn,2029.75,,
+C24-324,Overlook Storage,Storage,199.0,cluster,Still active,2028.9166666666667,2028.9166666666667,0.0
+C24-326,Lockport Storage,Storage,180.0,cluster,Still active,2028.9166666666667,2028.9166666666667,0.0
+C24-331,Hell Gate Energy Storage,Storage,90.0,cluster,Still active,2028.9166666666667,2028.9166666666667,0.0
+C24-333,Pouch Energy Storage System,Storage,47.1,cluster,Still active,2028.9166666666667,2028.9166666666667,0.0
+C24-336,Mill Point Solar II,Solar + storage,100.0,cluster,Still active,2028.9166666666667,2029.5833333333333,7.999999999998181
+C24-337,Aria Storage 1,Storage,100.0,cluster,Still active,2028.9166666666667,2028.9166666666667,0.0
+C24-338,Aria Storage 2,Storage,150.0,cluster,Still active,2028.9166666666667,2028.9166666666667,0.0
+C24-341,Marlboro Storage,Storage,100.0,cluster,Still active,2028.9166666666667,2028.9166666666667,0.0
+C24-352,Swiss Valley Energy Storage,Storage,300.0,cluster,Still active,2029.9166666666667,2029.9166666666667,0.0
+C24-358,Sugar Loaf Energy Storage I,Storage,300.0,cluster,Still active,2029.9166666666667,2029.9166666666667,0.0
+C24-362,Amsterdam Solar,Solar,150.0,cluster,Still active,2028.5,2029.9166666666667,17.00000000000091
+C24-363,Town Line Solar CSR Phase I,Solar + storage,240.0,cluster,Still active,2030.3333333333333,2029.75,-6.9999999999990905
+C24-364,Erie Canal BESS,Storage,230.0,cluster,Still active,2029.0833333333333,2029.0833333333333,0.0
+C24-366,Azalea Wind 1,Land-based wind,50.0,cluster,Still active,2029.9166666666667,2029.9166666666667,0.0
+C24-370,Azalea Wind 2,Land-based wind,50.0,cluster,Still active,2029.9166666666667,2029.9166666666667,0.0
