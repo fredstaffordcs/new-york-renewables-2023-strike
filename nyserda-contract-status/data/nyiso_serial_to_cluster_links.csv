@@ -1,0 +1,81 @@
+q,serial_name,serial_mw,cluster_q,cluster_name,cluster_tech,cluster_mw,cluster_ir
+560,Deer River Wind,100,C24-297,Deer River Wind,W,100,2024-09-27
+686,Bull Run Solar Energy Center,125,C24-029,Bull Run Solar,S,100,2024-08-01
+716,Moraine Solar Energy Center,93.5,C24-027,Moraine Solar Energy Center,S,93.55,2024-08-01
+800,Rich Road Solar Energy Center,240,C24-040,Rich Road Solar Energy Center,CR,240,2024-08-01
+860,Rosalen Solar Energy Center,200,C24-043,Rosalen Solar Energy Center,CR,200,2024-08-01
+866,North Country Wind,298.2,C26-0012,North Country Wind II,W,380,2026-07-31
+866,North Country Wind,298.2,C26-0011,North Country Wind,W,380,2026-07-31
+866,North Country Wind,298.2,C24-190,North Country Wind II,W,380,2024-09-18
+866,North Country Wind,298.2,C24-189,North Country Wind,W,380,2024-09-18
+869,Tabletop Solar,80,C24-184,Tabletop Solar,S,80,2024-09-18
+871,Verona Solar Energy Center I,250,C24-024,Verona Solar I,S,199,2024-08-01
+871,Verona Solar Energy Center I,250,C24-020,Verona Solar II,S,115,2024-08-01
+873,Verona Solar Energy Center II,250,C24-024,Verona Solar I,S,199,2024-08-01
+873,Verona Solar Energy Center II,250,C24-020,Verona Solar II,S,115,2024-08-01
+1009,Yellow Barn Solar,160,C24-201,Yellow Barn Solar,S,160,2024-09-19
+1031,Mill Point Solar,250,C24-336,Mill Point Solar II,CR,100,2024-10-10
+1038,ELP Rotterdam Solar,20,C24-102,ELP Rotterdam Solar,CR,35,2024-08-27
+1041,Silverline Energy Center,150,C24-179,Silverline Energy Center,CR,150,2024-09-17
+1042,Fort Edward Solar Farm (NY53),100,C26-0026,Fort Edward Solar Farm (NY53),S,100,2026-08-17
+1042,Fort Edward Solar Farm (NY53),100,C24-111,Fort Edward Solar Farm (NY53),S,100,2024-08-29
+1048,Declaration Energy Center,300,C24-204,Declaration Energy Center,CR,550,2024-09-19
+1077,Rutland Center Solar,110,C24-118,Rutland Center Solar,S,75,2024-08-30
+1088,Harvest Hills Solar,200,C24-348,Harvest Hills Solar,S,200,2024-10-14
+1089,Flat Creek Solar,200,C24-187,Flat Creek Solar II,S,100,2024-09-18
+1089,Flat Creek Solar,200,C24-185,Flat Creek Solar,S,200,2024-09-18
+1098,Kingbird Solar,20,C24-150,Kingbird Solar,S,20,2024-09-11
+1115,Flat Creek Solar 2,100,C24-187,Flat Creek Solar II,S,100,2024-09-18
+1115,Flat Creek Solar 2,100,C24-185,Flat Creek Solar,S,200,2024-09-18
+1130,Hoffman Falls Wind,72,C24-042,Hoffman Falls Wind 2,W,29.8,2024-08-01
+1130,Hoffman Falls Wind,72,C24-054,Hoffman Falls Wind,W,72,2024-08-01
+1136,Honey Ridge Solar,125,C24-250,Honey Ridge Solar,S,100,2024-09-23
+1137,Salt Rush Wind,75,C26-0007,Salt Rush Wind,W,150,2026-07-31
+1137,Salt Rush Wind,75,C24-016,Salt Rush Wind Energy,W,150,2024-08-01
+1139,Seventy-Seven Solar,100,C24-015,Seventy Seven Project,S,100,2024-08-01
+1140,Taproot Solar,205,C24-026,Taproot Solar,S,185,2024-08-01
+1141,Twinleaf Solar,75,C24-018,Twinleaf Solar,S,75,2024-08-01
+1146,Champlain Solar,100,C24-236,Champlain Solar,S,90,2024-09-22
+1148,Agricola Wind,97,C24-053,Agricola Wind,W,97,2024-08-01
+1151,York Run Solar,90,C24-206,"York Run Solar, LLC",S,90,2024-09-19
+1174,NY48 - Diamond Solar,60,C24-112,NY48 - Diamond Solar,S,60,2024-08-29
+1178,NY115 - Newport Solar,130,C24-113,NY115 - Newport Solar,S,130,2024-08-29
+1182,NY128 - Foothills Solar,40,C24-114,NY128 - Foothills Solar,S,40,2024-08-29
+1183,NY125A - Fort Covington Solar,250,C24-110,NY125A - Fort Covington Solar,S,250,2024-08-29
+1184,NY125B - Two Rivers Solar,200,C24-107,NY125B - Two Rivers Solar,S,200,2024-08-29
+1188,"North Seneca Solar Project, LLC",105,C24-193,North Seneca,S,90,2024-09-19
+1191,Gunns Corners Solar,100,C24-037,Gunns Corners Solar,S,140,2024-08-01
+1210,Gunns Corners Solar 2,40,C24-037,Gunns Corners Solar,S,140,2024-08-01
+1231,Mill Point Solar II,100,C24-336,Mill Point Solar II,CR,100,2024-10-10
+1236,Gravel Road Solar,128,C24-243,Gravel Road Solar,S,128,2024-09-23
+1238,Harvest Hills Solar 2,100,C24-348,Harvest Hills Solar,S,200,2024-10-14
+1260,St. Regis River,85,C24-305,St. Regis River LLC,CR,58.5,2024-10-01
+1292,Hemlock Hollow Wind,89.1,C24-052-001,Hemlock Hollow Wind,W,95,2024-08-01
+1294,Moran Solar,20,C24-240,Moran 2,S,100,2024-09-23
+1316,Bay Breeze Solar,200,C24-217,Bay Breeze solar,S,150,2024-09-20
+1316,Bay Breeze Solar,200,C26-0030,Bay Breeze solar,S,150,2026-08-25
+1335,Hoffman Falls Wind 2,102.5,C24-042,Hoffman Falls Wind 2,W,29.8,2024-08-01
+1335,Hoffman Falls Wind 2,102.5,C24-054,Hoffman Falls Wind,W,72,2024-08-01
+1343,Moonlight Flats Solar Power,250,C24-301,Moonlight Flats Solar,S,250,2024-09-30
+1361,Ditch Creek Solar,200,C24-319,Ditch Creek,CR,199.5,2024-10-05
+1404,Winner Solar,120,C24-128,Winner Solar,S,120,2024-09-05
+1410,Cayuga Solar LLC,20,C24-135,Cayuga Solar,S,60,2024-09-06
+1417,Russet Ridge Wind,118,C24-051,Russet Ridge Wind,W,119.1,2024-08-01
+1420,Glove City Solar,100,C24-357,Glove City Solar,S,100,2024-10-15
+1432,Cherry Valley Solar,125,C24-361,Cherry Valley Solar,S,125,2024-10-15
+1436,North Foothills,100,C24-360,North Foothills Solar,S,100,2024-10-15
+1452,Grass River Solar,80,C24-156,Grass River Solar,S,80,2024-09-12
+1458,TableTop Solar II,20,C24-184,Tabletop Solar,S,80,2024-09-18
+1475,Upper Falls Solar,46,C24-141,Upper Falls Solar,CR,46,2024-09-09
+1489,Block Perch Solar,100,C24-246,Block Perch solar,S,85,2024-09-23
+1492,Sidecar Solar,100,C24-209,Sidecar,S,50,2024-09-20
+1496,Yellow Feather Energy Center,110,C24-196,Yellow Feather,S,90,2024-09-19
+1497,Sweet Valley Solar,200,C24-195,Sweet Valley Solar,S,100,2024-09-19
+1509,Cayuga Solar,100,C24-135,Cayuga Solar,S,60,2024-09-06
+1549,Rolling Upland Wind Farm LLC,79.8,C24-322,Rolling Upland Wind Farm,W,79.8,2024-10-07
+1561,Wild Ox Solar,131.7,C24-116,Wild Ox Solar,CR,130,2024-08-30
+1562,"Iris Bloom Solar Project, LLC",151.8,C24-115,Iris Bloom Solar,CR,150,2024-08-30
+1566,Golden Knight Solar,140,C24-039,Golden Knight Solar,S,140,2024-08-01
+1577,Gillie Brook Solar,200,C24-137,Gillie Brook,S,60,2024-09-06
+1583,Agricola Wind 2,79.31,C24-053,Agricola Wind,W,97,2024-08-01
+1584,PA-Hockenberry,400,C24-245,PA-Hockenberry LLC,S,400,2024-09-23

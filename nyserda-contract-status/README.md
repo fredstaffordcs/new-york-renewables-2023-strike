@@ -65,5 +65,21 @@ python scripts/make_nypa_social.py
 
 Outputs are written to `output/`: the chart PNG, `ny_renewable_status_by_round.csv`, and the companion NYPA chart (`nypa_pipeline_chart.png`, with `nypa_pipeline_flows.csv`). Intermediate `.pkl` files also land there and need not be committed.
 
-### State involvement and queue outcomes (`scripts/make_state_involvement.py`)
-Tags every onshore wind/solar NYISO serial-study position active in the Oct-2025 queue file by whether it was tied to NYPA's Dec-2025 plan, held a NYSERDA Tier 1 contract under development on 11/25/2025, both or neither, and compares withdrawals and date changes in the Oct-2026 file. Data: `scripts/build_state_involvement.py` -> `data/nyiso_state_involvement.csv` (inputs `data/nyiso_queue_oct2025_oct2026.csv`, `data/nypa_roster.xlsx`, `data/nyserda_20251125_under_development.csv`, the last extracted from an Internet Archive copy of the NYSERDA dataset). Output: `output/ny_state_involvement_social.png`. Shows association, not causation: state programs select projects.
+### NYPA and NYSERDA involvement vs. queue survival (`scripts/make_before_after.py`)
+Follows the 223 onshore wind and solar positions active in NYISO's Oct-2023 queue file through Oct-2026, grouped by state support ever received: in NYPA's Oct-2024 draft plan; added by NYPA in 2025 (shown only in the footnote); any NYSERDA Tier 1 contract; or neither. Output: `output/ny_before_after_social.png`.
+
+- **Queue files.** `data/nyiso_queue_panel_2023_2026.csv` combines 18 NYISO files. The five from 2023-24 are Internet Archive copies of nyiso.com; the rest are NYISO's monthly files. Each is dated by its latest "Last Updated" entry, not by when it was captured. The Archive's 17-Dec-2024 capture is a stale copy of the 30-Jun-2024 file and is not used. No archived files exist for Oct-2024 to Apr-2025 (dotted on the chart). `scripts/build_queue_panel.py RAW_DIR` rebuilds the panel from the raw files.
+- **Re-filed projects.** In Aug-Oct 2024 many serial positions withdrew and re-entered NYISO's first cluster study as C24 positions. `scripts/build_before_after.py` links each serial position to cluster positions with a matching name and the same technology (`data/nyiso_serial_to_cluster_links.csv`, 80 links, one rejected as too generic) and counts a project as alive while either is active or built. It writes `data/nyiso_cohort_2023_2026.csv`.
+- **Offshore wind** is excluded. The 2023 files code it "W", the same as onshore wind.
+- **Selection.** NYPA's partners were further along: 11 of 14 had reached stage 10 or later in Sep-2024, against 55% of NYSERDA-only and 7% of unsupported positions. The chart shows association, not NYPA's effect.
+
+### Strike casualties with and without NYPA (`scripts/build_strike_orphans.py`)
+A narrower comparison of the 52 projects whose original NYSERDA contract (RESRFP17-1 to 21-1) was cancelled, that had no RESRFP22-1 or 23-1 replacement before NYPA's Oct-2024 plan, and that were still alive in the Sep-2024 queue file. Output: `data/strike_orphans.csv`. Results to Oct-2026:
+- **Survival:** NYPA's Oct-2024 picks 9 of 11, never-NYPA 11 of 31 (Fisher p = 0.01). At the same queue stage (10+), 7 of 9 against 7 of 12 (p = 0.64).
+- **With a new NYSERDA contract,** nearly all survived either way: 6 of 6 against 9 of 11.
+- **Without one:** NYPA 3 of 5 (Watkins Glen, North Side, Sandy Creek), never-NYPA 2 of 20 (p = 0.04).
+- **Progress.** NYPA picks at stage 9-10 more often completed an interconnection agreement (stage 11): 7 of 8 against 15 of 36 NYSERDA-only (p = 0.02). With a new NYSERDA contract the rates match: 6 of 7 against 9 of 12.
+
+`scripts/build_nypa_entry.py` writes `data/nypa_entry_vs_outcome.csv`: each NYPA-linked wind or solar project's queue status, stage and NYSERDA contracts in the last file before NYPA first listed it, and in Oct-2026. Stage key (NYISO "S" / "Project Status #"): 10 = cost allocation accepted, IA in progress; 11 = IA completed; 12 = under construction; 13-14 = in service. NYPA-to-queue links are the author's inferences.
+
+`scripts/build_state_involvement.py` (shared helper) maps queue positions to NYPA plan codes and to every NYSERDA Tier 1 contract in the 11/25/2025 file (`data/nyserda_20251125_tier1.csv`, from an Internet Archive copy of the NYSERDA dataset). It also writes `data/nyiso_state_involvement.csv`, which groups positions active in the Oct-2025 file by support ever received. Run order: `build_queue_panel.py` (optional; the panel is committed), `build_before_after.py`, `make_before_after.py`, `build_strike_orphans.py`, `build_nypa_entry.py`.
