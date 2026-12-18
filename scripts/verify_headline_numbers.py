@@ -62,8 +62,8 @@ def main(path):
         check("min step-up (%)", round(100 * min(s[0] for s in steps)), 20, 1)
         check("max step-up (%)", round(100 * max(s[0] for s in steps)), 64, 1)
 
-    st = Counter(r["contract_status_2026_09_30"] for r in r86)
-    print("contract status 9/30/2026 (86):", dict(st))
+    st = Counter(r["contract_status_2026_12_18"] for r in r86)
+    print("contract status 12/18/2026 (86):", dict(st))
     return 0 if ok else 1
 
 

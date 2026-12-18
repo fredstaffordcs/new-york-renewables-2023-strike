@@ -54,7 +54,9 @@ PROVISIONAL = {97}
 KNOWN_SHARED = {'234', '396'}
 # Roster rows whose contract status intentionally differs from "latest record on its queue":
 EXPECTED_XCHECK = {
-    44: 'expected: Sandy Creek is counted via the combined Greens Corners Solar Park RESRFP25-1 contract (q864)',
+    41: 'expected: since the 12/18/2026 data the Greens Corners Solar Park RESRFP25-1 record carries no queue number (was 864); resolve by name',
+    44: 'expected: Sandy Creek is counted via the combined Greens Corners Solar Park RESRFP25-1 contract (q864; queue field blank since 12/18/2026)',
+    88: 'expected: the "Baron Winds" RESRFP17-1 record (272 MW, Cancelled) was dropped from the 12/18/2026 data; q396 is shared, resolve by name',
     51: 'expected: q570 is shared by four 2016-RPS records; Coeymans\'s own record is the Operational one',
 }
 

@@ -2,7 +2,7 @@
 Static PNG chart: how little of NYSERDA's large-scale renewable contract capacity
 (onshore Tier 1 + offshore wind ORECs) is operating, by solicitation year.
 
-Data: build_data.py -> rows.pkl (NYSERDA dataset through 09/30/2026, incl. the
+Data: build_data.py -> rows.pkl (NYSERDA dataset through 12/18/2026, incl. the
 RESRFP25-1 contracts, + rebid links from NY_RES_rebid_crosswalk.xlsx);
 build_nypa.py -> NYPA flags (NYPA_dashboard_roster_vs_NYSERDA.xlsx, dashboard re-published 12/8/2026).
 Offshore MW are added into the same bars without visual distinction.
@@ -33,7 +33,7 @@ RULE = "#d8d6cf"
 NYPA = "#178f7e"          # teal: NYPA involvement
 NYPA_HATCH = "#8fd0c4"
 
-AS_OF = "Sept. 30, 2026"   # NYSERDA "Data Through Date"
+AS_OF = "Dec. 18, 2026"   # NYSERDA "Data Through Date"
 from pathlib import Path
 SP = str(Path(__file__).resolve().parents[1] / "output") + "/"
 rows = pd.read_pickle(SP + "rows_nypa.pkl")      # NYSERDA rows + nypa_partner flag
@@ -205,9 +205,9 @@ fig.text(0.085, 0.965, "NYSERDA & NYPA RENEWABLES SUPPORT  ·  NEW YORK STATE",
          fontsize=9, color=TEXT_MUTED, ha="left", va="top", fontweight="bold")
 fig.text(0.97, 0.965, "DATA AS OF", fontsize=9, color=TEXT_MUTED, ha="right", va="top",
          fontweight="bold")
-for _k, (_lab, _dt) in enumerate([("NYSERDA", "09/30/26"),
-                                  ("NYISO", "10/31/26"),
-                                  ("NYPA", "12/08/26")]):
+for _k, (_lab, _dt) in enumerate([("NYSERDA", "12/18/26"),
+                                  ("NYISO", "11/30/26"),
+                                  ("NYPA", "12/11/26")]):
     fig.text(0.97, 0.9455 - 0.0165 * _k, f"{_lab}: {_dt}", fontsize=9, color=TEXT_MUTED,
              ha="right", va="top")
 fig.text(0.085, 0.935, "New York has put a lot of state support behind renewables",
@@ -230,15 +230,15 @@ fig.text(0.085, 0.124,
          "By Fred Stafford, @fredstaffordcs, PublicPowerReview.org  \u2022  chart assembled with Claude",
          fontsize=9, color=TEXT_MUTED, ha="left")
 foot = [
-    "Sources: NYSERDA Large-Scale Renewable Projects (data through 9/30/2026, incl. RESRFP25-1 contracts); "
-    "NYISO interconnection queue (10/31/2026); EIA-860M (October 2026).",
+    "Sources: NYSERDA Large-Scale Renewable Projects (data through 12/18/2026, incl. RESRFP25-1 contracts); "
+    "NYISO interconnection queue (11/30/2026); EIA-860M (October 2026).",
     "All NYSERDA Tier 1 land-based awards (incl. repowers, upgrades, hydro, biogas, fuel cells) and offshore wind (OREC) awards, "
     "by solicitation name year. *Pre-2017: solicitations 2554/2985/3084/3257.",
-    "Under construction: NYISO queue status 12 or EIA-860M status U/V; NYSERDA lists these as under development. Excelsior (280 MW) "
-    "is energized (NYISO: in service) but not yet commercially operating.",
+    "Under construction: NYISO queue status 12 or EIA-860M status U/V; NYSERDA lists these as under development. Excelsior (280 MW) is "
+    "now Operational.",
     "Hatched: a cancelled award whose site was later rebid, or the rebid itself (matched by queue, permitting case or "
     "NYSERDA bid rosters); add-ons to active awards aren't hatched.",
-    "\u2021NYPA dashboard & draft plan (12/8/2026), utility-scale wind & solar; excludes storage and distributed solar. Most entries are "
+    "\u2021NYPA dashboard (12/11/2026) & draft plan (12/8/2026), utility-scale wind & solar; excl. storage & distributed solar. Most entries are "
     "non-binding letters of intent; most NYSERDA matches inferred.",
     f"\u00a7Dotted: utility-scale wind & solar listed in a NYPA plan or draft since Oct. 2024 and later dropped "
     f"({NYPA_DROP_MW:,.0f} MW, 18 projects, MW as last listed). Some continue without NYPA; see the NYPA review workbook.",
