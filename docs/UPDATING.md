@@ -109,7 +109,7 @@ These are unresolved and should be resolved explicitly rather than silently:
   count of 34.
 - **Valcour Ellenburg RESRFP25-1 award (33.08 MW)** does not fit the incremental pattern the other awards do.
 - **Roster #97** (Hecate Energy Greene County 1 and queue 569) is still provisional.
-- **Watchlist:** Excelsior (#3) is In Service in NYISO but still Under Development in NYSERDA; High Bridge (#27)
+- **Watchlist:** Excelsior (#3) is now Operational in NYSERDA (12/18/2026), so its strike ($101.47) is final; High Bridge (#27)
   has a withdrawn queue position but a live contract; South Ripley (#25) and Orleans / Hemlock Ridge (#90) have
   cancelled contracts but active queue positions; Cider Solar (#2) keeps slipping its in-service date; Mohawk (#40)
   withdrew from the queue on 10/31/2026 while NYPA's draft keeps it (M1) at a reduced 64 MW, completion Q4 2031 -

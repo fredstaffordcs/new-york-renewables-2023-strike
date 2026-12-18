@@ -82,7 +82,8 @@ def write_csv(path, header, rows):
 
 def roster_names(headers):
     """Map each roster header to a stable machine name; returns list of (name, is_nypa)."""
-    names, last_status_date = [], None
+    names, last_status_date, last_contract_date = [], None, None
+    contract_dates = [iso(DATE_RE.search(str(h))) for h in headers if str(h).strip().startswith("Contract Status")]
     for h in headers:
         h = str(h).strip()
         if h in ROSTER_FIXED:
@@ -94,9 +95,12 @@ def roster_names(headers):
             continue
         m = DATE_RE.search(h)
         if h.startswith("Contract Status"):
-            names.append((f"contract_status_{iso(m)}", False))
+            last_contract_date = iso(m)
+            names.append((f"contract_status_{last_contract_date}", False))
         elif h.startswith("Contract change vs"):
-            names.append(("contract_change_notes_latest", False))
+            # notes follow the status column they describe; the newest pair keeps the stable '_latest' name
+            tag = "latest" if last_contract_date == max(contract_dates) else last_contract_date
+            names.append((f"contract_change_notes_{tag}", False))
         elif h.startswith("NYISO interconnection status"):
             last_status_date = iso(m)
             names.append((f"nyiso_status_{last_status_date}", False))
@@ -153,6 +157,7 @@ def export_inflation(wb, out):
                    and ws.cell(row=i, column=2).value == "Project")
     export_table(wb, "Inflation Adjustment", "price_adjustment_contracts.csv", out, header_row=hdr_row,
                  rename={"Idx strike (9/30/2026)": "index_strike_latest",
+                         "Idx strike (12/18/2026)": "index_strike_latest",
                          "Award strike (bid)": "award_strike_bid",
                          "Realized adj.": "realized_adjustment",
                          "Implied Index_T": "implied_index_t"})
@@ -171,7 +176,8 @@ def main(argv):
     n24 = export_table(wb, "2024 Crosswalk", "resrfp24_1_bids.csv", out)
     assert (n23, n24) == (57, 36), f"unexpected bid counts: {n23}, {n24}"
     export_table(wb, "2025 Proposals (verified)", "resrfp25_1_proposals.csv", out,
-                 rename={"2025 Proposal": "proposal_2025"})
+                 rename={"2025 Proposal": "proposal_2025",
+                         "Award MW (12/18/2026 dataset)": "award_mw_dataset"})
     export_inflation(wb, out)
     return 0
 

@@ -23,6 +23,7 @@ All CSVs in `data/derived/` are generated from `workbooks/NY_RES_rebid_crosswalk
 | `rebid_rec_usd_mwh` | Strike price in the re-bid award, $/MWh. `TBD` if unpublished. |
 | `contract_status_YYYY_MM_DD` | NYSERDA contract status in the snapshot of that date: Under Development, Operational, Cancelled. |
 | `contract_change_notes_latest` | What changed in the latest contract snapshot and why. |
+| `contract_change_notes_YYYY_MM_DD` | Notes for an earlier contract snapshot (the status column of that date). |
 | `nyiso_status_YYYY_MM_DD` | NYISO queue status in the file of that date: `Active in queue (LFIP stage N)`, `In service`, `Withdrawn from queue`, or a label if there is no usable position. `(PROVISIONAL)` marks a doubtful match. |
 | `nyiso_change_notes_YYYY_MM_DD` | Explanation of any change relative to the previous month's file. |
 | `nyiso_queue_as_listed` | The queue number as originally listed on the roster (some are wrong or placeholders; the corrected positions are in the toolkit's `EFF_QUEUE`). |
@@ -62,8 +63,8 @@ All CSVs in `data/derived/` are generated from `workbooks/NY_RES_rebid_crosswalk
 
 `proposal_2025`, `tech`, `county_town`, `proposer`, `bid_mw`, `queue` (NYISO position), `ores_a10_case`,
 `prior_nyserda_award_match`, `classification` (for example `Re-bid of abandoned`), `prior_annual_mwh`,
-`resrfp25_1_result_9_23_2026` (result as announced), `result_note`, and `award_mw_9_30_2026_dataset` (award
-capacity in the 9/30/2026 NYSERDA data).
+`resrfp25_1_result_9_23_2026` (result as announced), `result_note`, and `award_mw_dataset` (award
+capacity in the latest NYSERDA data; unchanged between 9/30 and 12/18/2026).
 
 ## `price_adjustment_contracts.csv`: the 17 contracts with a one-time price adjustment
 
