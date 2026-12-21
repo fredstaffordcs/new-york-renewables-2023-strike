@@ -1,6 +1,6 @@
 """Build the per-row dataset for the chart from the NYSERDA Large-Scale Renewable
-Projects file (data through 09/30/2026, which now carries the RESRFP25-1 contracts)
-plus the rebid links in NY_RES_rebid_crosswalk.xlsx (12/9/2026 version)."""
+Projects file (data through 12/18/2026, which carries the RESRFP25-1 contracts)
+plus the rebid links in NY_RES_rebid_crosswalk.xlsx (12/18/2026 version)."""
 import re, sys, pandas as pd, openpyxl
 pd.set_option("display.width", 220); pd.set_option("display.max_rows", 400)
 
@@ -8,9 +8,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 D = str(ROOT / "data") + "/"
 O = str(ROOT / "output") + "/"
-df = pd.read_csv(D + "nyserda_20260930.csv")
+df = pd.read_csv(D + "nyserda_20261218.csv")
 DATA_THROUGH = df["Data Through Date"].iloc[0]
-assert (df["Data Through Date"] == DATA_THROUGH).all() and DATA_THROUGH == "09/30/2026", DATA_THROUGH
+assert (df["Data Through Date"] == DATA_THROUGH).all() and DATA_THROUGH == "12/18/2026", DATA_THROUGH
 MW = "New Renewable Capacity (MW)"
 df[MW] = pd.to_numeric(df[MW].astype(str).str.replace(",", ""), errors="coerce")
 df["sol"] = df["Solicitation Name"].astype(str).str.strip()
@@ -94,16 +94,17 @@ rows["linked"] = rows.replaced_later | rows.is_rebid
 assert (rows.loc[list(earlier), "status"] == "Cancelled").all()
 
 # ---- Under construction. NYSERDA's status field has no construction stage, so
-# this comes from NYISO's queue (status 12 "Under Construction", 10/31/2026 file,
-# per the crosswalk's roster column AM)
+# this comes from NYISO's queue (status 12 "Under Construction", 11/30/2026 file,
+# per the crosswalk's roster column AQ)
 # or EIA-860M (status U/V/TS, October 2026) -- either source is enough. Re-checked
-# 12/9/2026 against both: the set below is unchanged. Baron Winds II, the one project that
+# 12/18/2026 against both: the set below is unchanged apart from Excelsior. Baron Winds II, the one project that
 # had crossed into operation ahead of NYSERDA, is now Operational in NYSERDA's
 # own 9/30 data, so no "built ahead of NYSERDA" override is needed any more.
-# Excelsior (q721) moved to NYISO's "In Service" sheet in the 9/30 queue. NYISO "In
-# Service" = energized, not commercial operation (8/31 file gave COD 11-2026), and
-# NYSERDA still lists it Under Development, so it stays "under construction" here.
-UC = {("RESRFP23-1", n) for n in ["Alle-Catt Wind", "Cider Solar Farm", "Excelsior Energy Center LLC",
+# Excelsior (q721) moved to NYISO's "In Service" sheet in the 9/30 queue and NYSERDA's
+# 12/18/2026 data list its RESRFP23-1 contract Operational (COD 2026), so it is no longer
+# in the under-construction set.
+assert rows.loc[rid("RESRFP23-1", "Excelsior Energy Center LLC"), "status"] == "Operational"
+UC = {("RESRFP23-1", n) for n in ["Alle-Catt Wind", "Cider Solar Farm",
       "Dog Corners Solar", "Flat Hill Solar", "Valley Solar", "Scipio Solar", "Watkins Road Solar"]
       } | {("ORECRFP23-1", "Empire Wind"), ("ORECRFP23-1", "Sunrise Wind")}
 for k in UC:

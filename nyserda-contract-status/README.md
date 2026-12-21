@@ -4,17 +4,19 @@
 
 How much of the large-scale renewable capacity NYSERDA has contracted is operating,
 under construction, in development or cancelled, by solicitation round, with NYPA's
-involvement shown alongside. Status as of Sept. 30, 2026.
+involvement shown alongside. Status as of Dec. 18, 2026.
 
 ## Headline (each site counted once)
 
 | Status | MW | Share |
 |---|---:|---:|
-| Operating | 1,484 | 7% |
-| Under construction | 2,952 | 14% |
+| Operating | 1,762 | 9% |
+| Under construction | 2,672 | 13% |
 | Under development | 4,299 | 21% |
-| Cancelled | 11,953 | 58% |
-| **Total** | **20,688** | |
+| Cancelled | 11,682 | 57% |
+| **Total** | **20,416** | |
+
+Against the 9/30/2026 data: Excelsior (280 MW) moved from under construction to operating; Chasm Falls hydro (1.6 MW) moved from operating to cancelled; and NYSERDA dropped the cancelled 272 MW "Baron Winds" RESRFP17-1 record (the site lives on as Baron Winds I and II), which is why the total fell.
 
 ## Companion chart: NYPA's pipeline, plan by plan
 
@@ -38,17 +40,17 @@ A 4:5 image (1600 x 2000 px) of the 72 entries on NYPA's dashboard (12/8/2026) b
 
 ## Inputs (`data/`)
 
-- `nyserda_20260930.csv`: NYSERDA, *Large-scale Renewable Projects Reported by NYSERDA: Beginning 2004* (Open NY dataset dprp-55ye), data through 9/30/2026.
-- `crosswalk.xlsx`: NY RES rebid crosswalk (12/9/2026). Links each cancelled award to its later rebid and carries NYISO queue status through the 10/31/2026 file.
-- `nypa_roster.xlsx`: NYPA Renewables Dashboard roster matched to NYSERDA awards (dashboard re-published 12/8/2026 with NYPA's Dec-2026 public comment draft plan; 72 codes). Its 'Dropped by NYPA' tab lists every project and storage site NYPA has dropped from its plans since October 2024.
+- `nyserda_20261218.csv`: NYSERDA, *Large-scale Renewable Projects Reported by NYSERDA: Beginning 2004* (Open NY dataset dprp-55ye), data through 12/18/2026 (main chart). `nyserda_20260930.csv` (data through 9/30/2026) is kept for `build_strike_orphans.py`.
+- `crosswalk.xlsx`: NY RES rebid crosswalk (12/18/2026). Links each cancelled award to its later rebid and carries NYISO queue status through the 11/30/2026 file.
+- `nypa_roster.xlsx`: NYPA Renewables Dashboard roster matched to NYSERDA awards (dashboard re-published 12/8/2026 with NYPA's Dec-2026 public comment draft plan and re-edited 12/11/2026; 72 codes). Its 'Dropped by NYPA' tab lists every project and storage site NYPA has dropped from its plans since October 2024.
 - `nypa_plan_snapshots.csv`: MW of every project card and storage-portfolio site in four NYPA plan documents (Oct-2024 draft, Jul-2025 draft, Dec-2025 Updated Plan, Dec-2026 draft), as printed by NYPA. Totals match NYPA's own headline figures for each document (over 3.5 GW, nearly 7 GW, nearly 5.5 GW, over 7.7 GW).
 
 ## Method
 
 - **Universe:** every NYSERDA Tier 1 land-based award (including repowers, upgrades, hydro, biogas and fuel cells) plus offshore wind (OREC) awards. Tier 2, maintenance, Tier 4 transmission and offshore wind supply-chain awards are excluded.
 - **Grouping:** bars are grouped by the year in the solicitation's name.
-- **Rebids:** a cancelled award that was later rebid is hatched in its original round and dropped from the headline total, so each site is counted once, at its latest contract's status. The bar heights therefore double-count rebid sites (27,605 MW in total).
-- **Under construction:** NYSERDA's data has no construction stage. A project counts as under construction if NYISO lists it at queue status 12 or EIA-860M lists it at status U/V/TS (October 2026; the set is unchanged from the August and September files). Excelsior (280 MW) is energized but not yet commercially operating, so it stays in this category.
+- **Rebids:** a cancelled award that was later rebid is hatched in its original round and dropped from the headline total, so each site is counted once, at its latest contract's status. The bar heights therefore double-count rebid sites (27,333 MW in total).
+- **Under construction:** NYSERDA's data has no construction stage. A project counts as under construction if NYISO lists it at queue status 12 or EIA-860M lists it at status U/V/TS (October 2026; the November file is due 12/23/2026). Excelsior (280 MW) left this category when NYSERDA's 12/18/2026 data listed it Operational.
 - **NYPA:** strips show NYPA backing for NYSERDA contracts that are still active. The separate NYPA column shows NYPA projects with no active NYSERDA contract. Most NYPA entries are non-binding letters of intent, and most matches to NYSERDA projects are inferred. Utility-scale wind and solar only: storage and solar of 5 MW or less are excluded, except Hannacroix (5 MW), which NYPA named. A dotted segment above the NYPA column shows the 2,376 MW of utility-scale wind and solar that NYPA listed in a plan since October 2024 and later dropped (18 projects, MW as last listed); some of those projects continue without NYPA. The December 2026 draft added sites that already hold active NYSERDA contracts (York Run, Yellow Barn, Highbanks, ELP Granby Solar II) and ex-NYSERDA sites (Clear View, Hatchery, and probably Oxbow Hill).
 
 ## Reproduce
