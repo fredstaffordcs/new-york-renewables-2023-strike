@@ -127,8 +127,8 @@ fig.text(0.085, 0.965, "NYPA RENEWABLES PIPELINE  ·  NEW YORK STATE", fontsize=
          ha="left", va="top", fontweight="bold")
 fig.text(0.97, 0.965, "DATA AS OF", fontsize=9, color=TEXT_MUTED, ha="right", va="top", fontweight="bold")
 fig.text(0.97, 0.9455, "NYPA: 12/08/26", fontsize=9, color=TEXT_MUTED, ha="right", va="top")
-fig.text(0.97, 0.929, "NYSERDA: 09/30/26", fontsize=9, color=TEXT_MUTED, ha="right", va="top")
-fig.text(0.97, 0.9125, "NYISO: 10/31/26", fontsize=9, color=TEXT_MUTED, ha="right", va="top")
+fig.text(0.97, 0.929, "NYSERDA: 12/18/26", fontsize=9, color=TEXT_MUTED, ha="right", va="top")
+fig.text(0.97, 0.9125, "NYISO: 11/30/26", fontsize=9, color=TEXT_MUTED, ha="right", va="top")
 fig.text(0.085, 0.935, "NYPA's renewables list keeps turning over", fontsize=18, fontweight="bold",
          color=TEXT_PRIMARY, ha="left", va="top")
 share = round(100 * DROP_WS / EVER_WS)
@@ -152,7 +152,7 @@ foot = [
     "Distributed solar (under 47 MW in every document) excluded.",
     "Wind & solar includes hybrid solar-plus-storage projects at their listed MW. Entries are mostly non-binding letters of intent. "
     "Net change also reflects resized projects.",
-    "Right panel: NYSERDA contract status 9/30/2026 and NYISO queue 10/31/2026, matched through the NY RES rebid crosswalk; "
+    "Right panel: NYSERDA contract status 12/18/2026 and NYISO queue 11/30/2026, matched through the NY RES rebid crosswalk; "
     "E1 = Alle-Catt is a possible match only.",
 ]
 for k, line in enumerate(foot):

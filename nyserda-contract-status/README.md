@@ -22,7 +22,7 @@ Against the 9/30/2026 data: Excelsior (280 MW) moved from under construction to 
 
 ![NYPA pipeline chart](output/nypa_pipeline_chart.png)
 
-MW NYPA listed in each plan document, split into projects carried over and newly added, with projects dropped since the previous document below the axis. The right panel shows what became of the dropped wind and solar, using NYSERDA contract status (9/30/2026) and NYISO queue status (10/31/2026) from the crosswalk.
+MW NYPA listed in each plan document, split into projects carried over and newly added, with projects dropped since the previous document below the axis. The right panel shows what became of the dropped wind and solar, using NYSERDA contract status (12/18/2026) and NYISO queue status (11/30/2026) from the crosswalk.
 
 | Wind & solar (MW) | Oct 2024 draft | Jul 2025 draft | Dec 2025 plan | Dec 2026 draft |
 |---|---:|---:|---:|---:|
